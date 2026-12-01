@@ -139,8 +139,8 @@ Il n'y a donc pas de gagnant universel, et c'est tant mieux. Fidme gagne sur le 
 Dans les deux cas, faites le test avec votre matériel : scannez le QR code sur un iPhone et sur un Android, créditez un tampon, déclenchez une récompense, et vérifiez l'email reçu. Une promesse de simplicité ne dit rien de la fluidité réelle un samedi midi.
 
 <div class="cta-block">
-  <a href="https://taap.it/RYNFv38" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://taap.it/jtQJUGy" class="cta-btn" rel="nofollow sponsored" target="_blank">→ S'inscrire à Grow Lot</a>
+  <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn" rel="nofollow sponsored" target="_blank">→ S'inscrire à Grow Lot</a>
 </div>
 
 ## Sources

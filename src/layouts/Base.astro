@@ -556,6 +556,23 @@ const websiteSchema = JSON.stringify({
       border-radius: 50%;
       opacity: 0.04;
     }
+    .cta-box a.cta-secondary {
+      display: block;
+      margin-top: .65rem;
+      background: none;
+      color: rgba(255,255,255,.82) !important;
+      font-size: .85rem;
+      font-weight: 600;
+      padding: 0;
+      text-decoration: underline;
+    }
+    .cta-box a.cta-secondary:hover { color: #fff !important; background: none; transform: none; }
+    .related-posts { margin-top: 3rem; border-top: 2px solid var(--border); padding-top: 2rem; }
+    .related-posts h2 { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; margin-bottom: 1.2rem; }
+    .related-posts ul { list-style: none; padding: 0; margin: 0; }
+    .related-posts li { margin-bottom: 1rem; }
+    .related-posts li a { font-weight: 700; }
+    .related-posts li p { margin: .2rem 0 0; font-size: .88rem; opacity: .7; }
     .cta-box h3 {
       font-size: 1.3rem;
       color: white;
@@ -612,7 +629,11 @@ const websiteSchema = JSON.stringify({
     <a href="/" class="logo">kdok<em>do</em></a>
     <nav class="header-nav">
       <a href="/blog">Articles</a>
+      <a href="/comparatifs">Comparatifs</a>
       <a href="/a-propos">À propos</a>
+      &nbsp;·&nbsp; <a href="/comparatifs">Tous les comparatifs</a>
+      &nbsp;·&nbsp; <a href="https://www.grow-lot.com/carte-de-fidelite/">Carte de fidélité</a>
+      &nbsp;·&nbsp; <a href="https://www.grow-lot.com/tarifs/">Tarifs</a>
     </nav>
   </header>
   <div class="page-wrap">

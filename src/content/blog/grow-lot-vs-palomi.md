@@ -115,7 +115,7 @@ Avant de signer, faites tester les deux parcours par une personne de votre équi
 
 </div>
 
-<a class="cta-button" href="https://taap.it/jtQJUGy">Découvrir Grow Lot</a>
+<a class="cta-button" href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription">Découvrir Grow Lot</a>
 
 ## Questions fréquentes
 
@@ -137,8 +137,8 @@ Non. Il ne faut pas offrir de récompense en échange d'un avis, ni orienter les
 
 ### Où consulter les tarifs à jour ?
 
-Les tarifs publics de Palomi sont disponibles sur [palomi.fr/pricing](https://palomi.fr/pricing). Pour Grow Lot, consultez [le site officiel](https://taap.it/RYNFv38) et demandez confirmation du prix applicable à votre situation.
+Les tarifs publics de Palomi sont disponibles sur [palomi.fr/pricing](https://palomi.fr/pricing). Pour Grow Lot, consultez [le site officiel](https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir) et demandez confirmation du prix applicable à votre situation.
 
 ---
 
-*Sources consultées le 31 octobre 2026 : [site de Palomi](https://palomi.fr/), [tarifs Palomi](https://palomi.fr/pricing), [comparatif marché publié par Palomi](https://palomi.fr/comparatif/top-solutions-fidelite-commercants-2026), [site Grow Lot](https://taap.it/RYNFv38). Palomi publie lui-même le comparatif de marché cité ; ses affirmations éditoriales sont attribuées à l'éditeur et les tarifs sont présentés comme relevés, non comme vérifiés indépendamment. Les informations Grow Lot et tarifs de référence sont ceux fournis pour cette publication. Données vérifiées à la date indiquée, susceptibles d'évoluer.*
+*Sources consultées le 31 octobre 2026 : [site de Palomi](https://palomi.fr/), [tarifs Palomi](https://palomi.fr/pricing), [comparatif marché publié par Palomi](https://palomi.fr/comparatif/top-solutions-fidelite-commercants-2026), [site Grow Lot](https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir). Palomi publie lui-même le comparatif de marché cité ; ses affirmations éditoriales sont attribuées à l'éditeur et les tarifs sont présentés comme relevés, non comme vérifiés indépendamment. Les informations Grow Lot et tarifs de référence sont ceux fournis pour cette publication. Données vérifiées à la date indiquée, susceptibles d'évoluer.*

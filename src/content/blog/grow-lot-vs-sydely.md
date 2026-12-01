@@ -120,8 +120,8 @@ Il n'y a pas de gagnant universel. Un salon de coiffure qui veut seulement rempl
 Dans les deux cas, faites la démonstration avec votre matériel : ajoutez une carte sur un iPhone et sur un Android, créditez un passage, déclenchez une récompense et envoyez une notification. Une mention Wallet sur une page produit ne dit rien de la fluidité réelle au comptoir.
 
 <div class="cta-block">
-  <a href="https://taap.it/RYNFv38" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://taap.it/jtQJUGy" class="cta-btn" rel="nofollow sponsored" target="_blank">→ S'inscrire à Grow Lot</a>
+  <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn" rel="nofollow sponsored" target="_blank">→ S'inscrire à Grow Lot</a>
 </div>
 
 ## Sources

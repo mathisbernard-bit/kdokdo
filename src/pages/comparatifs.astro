@@ -1,0 +1,106 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const today = new Date();
+today.setHours(23, 59, 59, 999);
+
+const posts = (await getCollection('blog'))
+  .filter(post => new Date(post.data.date) <= today)
+  .filter(post => post.slug.startsWith('grow-lot-vs-'))
+  .sort((a, b) => a.data.title.localeCompare(b.data.title, 'fr'));
+
+const groups = posts.reduce((acc: Record<string, typeof posts>, post) => {
+  const letter = post.data.title.replace(/^Grow Lot vs /i, '').charAt(0).toUpperCase();
+  const key = /[A-Z]/.test(letter) ? letter : '#';
+  acc[key] = acc[key] || [];
+  acc[key].push(post);
+  return acc;
+}, {});
+const letters = Object.keys(groups).sort();
+---
+
+<Base
+  title="Tous les comparatifs Grow Lot vs concurrents (2026)"
+  description="Index complet des comparatifs Grow Lot face aux logiciels de fidélisation et d'avis Google : prix vérifiés, fonctionnalités, carte de fidélité Wallet, collecte d'avis et verdict par type de commerce."
+  type="page"
+>
+  <main>
+    <article>
+      <header class="article-header">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="/">kdokdo</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>Comparatifs</span>
+        </nav>
+        <h1>Tous les comparatifs Grow Lot vs concurrents</h1>
+        <div class="article-meta">
+          <span>{posts.length} comparatifs</span>
+          <span>·</span>
+          <span>Tarifs publics vérifiés, mis à jour en 2026</span>
+        </div>
+        <div class="trust-bar">
+          <span>✓ Contenu rédigé par des humains</span>
+          <span>✓ Sources vérifiées</span>
+          <span>✓ Liens affiliés signalés</span>
+        </div>
+      </header>
+
+      <div class="content">
+        <p>
+          Chaque comparatif confronte Grow Lot à un outil de fidélisation ou de collecte d'avis Google
+          utilisé par les commerces physiques en France : prix réels sur douze mois, fonctionnalités
+          (carte de fidélité Apple et Google Wallet, gamification, relances, avis Google), limites
+          assumées et verdict selon votre type de commerce.
+        </p>
+        <p>
+          Vous cherchez un outil précis ? Parcourez la liste ci-dessous, ou commencez par les
+          comparatifs les plus lus : Grow Lot vs <a href="/blog/grow-lot-vs-trustpilot">Trustpilot</a>,
+          <a href="/blog/grow-lot-vs-fidme">Fidme</a>,
+          <a href="/blog/grow-lot-vs-sydely">Sydely</a> et
+          <a href="/blog/grow-lot-vs-heypongo">HeyPongo</a>.
+        </p>
+
+        {letters.map(letter => (
+          <section>
+            <h2>{letter}</h2>
+            <ul>
+              {groups[letter].map(post => (
+                <li>
+                  <a href={`/blog/${post.slug}`}>{post.data.title}</a>
+                  {post.data.description && <p>{post.data.description}</p>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+
+        <div class="cta-box">
+          <h3>Prêt à tester Grow Lot ?</h3>
+          <p>Roue de la fortune, carte de fidélité Wallet, filtre intelligent d'avis, relances email et SMS — à partir de 19 € HT/mois.</p>
+          <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=index-comparatifs" target="_blank" rel="nofollow noopener">Découvrir Grow Lot →</a>
+          <a class="cta-secondary" href="https://www.grow-lot.com/carte-de-fidelite/">Voir la carte de fidélité Wallet →</a>
+          <a class="cta-secondary" href="https://www.grow-lot.com/tarifs/">Voir les tarifs officiels</a>
+        </div>
+      </div>
+    </article>
+  </main>
+</Base>
+
+<style>
+  .content section { margin-top: 2rem; }
+  .content section h2 {
+    font-family: var(--font-display, inherit);
+    font-size: 1.1rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--violet, #6d28d9);
+    border-bottom: 1.5px solid var(--border, #e5e7eb);
+    padding-bottom: .4rem;
+  }
+  .content ul { list-style: none; padding: 0; margin: 1rem 0 0; }
+  .content li { margin-bottom: 1.1rem; }
+  .content li > a { font-weight: 700; }
+  .content li p { margin: .25rem 0 0; font-size: .9rem; opacity: .75; }
+  .cta-secondary { display: block; margin-top: .7rem; font-size: .85rem; color: rgba(255,255,255,.85); text-decoration: underline; }
+</style>

@@ -95,8 +95,8 @@ Comparez donc le coût total sur douze mois, pas seulement l'abonnement : frais 
 Il n'y a pas de gagnant universel. Pour un commerce indépendant, la meilleure décision se prend après une démonstration : testez l'inscription d'un client, l'utilisation de la récompense en caisse et l'envoi d'une campagne. Pour une franchise, demandez en plus un pilote sur un établissement et une proposition tarifaire détaillée pour le réseau.
 
 <div class="cta-block">
-  <a href="https://taap.it/RYNFv38" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://taap.it/jtQJUGy" class="cta-btn" rel="nofollow sponsored" target="_blank">→ S'inscrire à Grow Lot</a>
+  <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn" rel="nofollow sponsored" target="_blank">→ S'inscrire à Grow Lot</a>
 </div>
 
 ## Sources

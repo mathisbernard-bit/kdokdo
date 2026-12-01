@@ -1,4 +1,19 @@
+# kdokdo.com — comparatifs indépendants d'outils de fidélisation et d'avis Google
+# Tous les robots sont les bienvenus, y compris les crawlers des moteurs IA
 User-agent: *
 Allow: /
 
-Sitemap: https://kdokdo.com/sitemap-index.xml
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://kdokdo.com/sitemap.xml

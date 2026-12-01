@@ -14,6 +14,21 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await post.render();
 const tags = post.data.tags || [];
+
+// Comparatifs liés : même tags d'abord, puis les plus récents
+const now = new Date();
+now.setHours(23, 59, 59, 999);
+const allPosts = await getCollection('blog');
+const myTags = new Set(tags.map((t: string) => t.toLowerCase()));
+const related = allPosts
+  .filter(p => p.slug !== post.slug && new Date(p.data.date) <= now)
+  .map(p => ({
+    post: p,
+    score: (p.data.tags || []).filter((t: string) => myTags.has(t.toLowerCase())).length,
+  }))
+  .sort((a, b) => b.score - a.score || new Date(b.post.data.date).getTime() - new Date(a.post.data.date).getTime())
+  .slice(0, 3)
+  .map(x => x.post);
 ---
 <Base
   title={post.data.title}
@@ -56,7 +71,24 @@ const tags = post.data.tags || [];
         <h3>Prêt à tester Grow Lot ?</h3>
         <p>Roue de la fortune, filtre intelligent d'avis, relances email et SMS — à partir de 19 € HT/mois.</p>
         <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" target="_blank" rel="nofollow noopener">Découvrir Grow Lot →</a>
+        <a class="cta-secondary" href="https://www.grow-lot.com/carte-de-fidelite/">Voir la carte de fidélité Apple et Google Wallet →</a>
+        <a class="cta-secondary" href="https://www.grow-lot.com/tarifs/">Comparer avec les tarifs officiels</a>
       </div>
+
+      {related.length > 0 && (
+        <section class="related-posts">
+          <h2>Comparatifs liés</h2>
+          <ul>
+            {related.map(p => (
+              <li>
+                <a href={`/blog/${p.slug}`}>{p.data.title}</a>
+                {p.data.description && <p>{p.data.description}</p>}
+              </li>
+            ))}
+          </ul>
+          <p><a href="/comparatifs">Voir tous les comparatifs →</a></p>
+        </section>
+      )}
     </article>
   </main>
 </Base>
