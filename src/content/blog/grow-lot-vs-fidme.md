@@ -140,7 +140,7 @@ Dans les deux cas, faites le test avec votre matériel : scannez le QR code sur 
 
 <div class="cta-block">
   <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn" rel="nofollow sponsored" target="_blank">→ S'inscrire à Grow Lot</a>
+  <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Demander une démo</a>
 </div>
 
 ## Sources

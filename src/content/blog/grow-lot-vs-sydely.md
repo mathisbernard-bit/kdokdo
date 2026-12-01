@@ -121,7 +121,7 @@ Dans les deux cas, faites la démonstration avec votre matériel : ajoutez une c
 
 <div class="cta-block">
   <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn" rel="nofollow sponsored" target="_blank">→ S'inscrire à Grow Lot</a>
+  <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Demander une démo</a>
 </div>
 
 ## Sources

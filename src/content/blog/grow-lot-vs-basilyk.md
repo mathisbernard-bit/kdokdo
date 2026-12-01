@@ -8,7 +8,7 @@ faq:
   - question: "Basilyk propose-t-il un filtre anti-avis négatifs ?"
     answer: "Non. Avec Basilyk, tous les avis — bons ou mauvais — sont publiés directement sur votre fiche Google. Il n'existe pas de filtre de modération interne."
   - question: "Grow Lot propose-t-il un essai gratuit ?"
-    answer: "Oui, Grow Lot propose une démonstration gratuite sur son site officiel grow-lot.com."
+    answer: "Non. Grow Lot ne propose pas d'essai gratuit : l'entrée se fait par une démonstration personnalisée, puis un abonnement sans engagement à partir de 19 € HT/mois."
   - question: "Basilyk fonctionne-t-il uniquement avec des QR codes ?"
     answer: "Oui, l'ensemble des stratégies Basilyk repose sur des QR codes physiques (stickers, plexiglass, bois gravé, flyers). L'outil n'inclut pas d'e-mail marketing ni de relances automatisées."
   - question: "Grow Lot inclut-il du matériel physique ?"
@@ -154,7 +154,7 @@ Pour la grande majorité des commerçants qui veulent un **impact mesurable sur 
 
 <div class="faq-item">
   <p class="faq-q">Grow Lot propose-t-il un essai gratuit ?</p>
-  <p class="faq-a">Oui, Grow Lot propose une démonstration gratuite sur <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" rel="nofollow sponsored">grow-lot.com</a>.</p>
+  <p class="faq-a">Non. Grow Lot ne propose pas d'essai gratuit : l'entrée se fait par une <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" rel="nofollow sponsored">démonstration personnalisée</a>, puis un abonnement sans engagement à partir de 19 € HT/mois.</p>
 </div>
 
 <div class="faq-item">

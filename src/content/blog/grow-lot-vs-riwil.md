@@ -8,7 +8,7 @@ faq:
   - question: "Riwil est-il gratuit ?"
     answer: "Riwil propose un essai gratuit d'un mois sans carte bancaire, puis 9 €/mois ou 83 €/an."
   - question: "Grow Lot propose-t-il un essai gratuit ?"
-    answer: "Oui, Grow Lot propose une démonstration sur son site officiel grow-lot.com."
+    answer: "Non. Grow Lot ne propose pas d'essai gratuit : l'entrée se fait par une démonstration personnalisée, puis un abonnement sans engagement à partir de 19 € HT/mois."
   - question: "Peut-on utiliser Grow Lot pour plusieurs établissements ?"
     answer: "Oui, Grow Lot s'adresse aux franchises et réseaux multi-établissements avec une offre Réseau sur devis (de 3 à 50+ établissements, supports inclus) ou une option à +17 € HT/mois par site supplémentaire sur l'offre Essentiel."
   - question: "Quelle solution est la mieux adaptée aux restaurants ?"
@@ -168,7 +168,7 @@ Pour la grande majorité des commerçants qui prennent leur marketing local au s
 
 <div class="faq-item">
   <p class="faq-q">Grow Lot propose-t-il un essai gratuit ?</p>
-  <p class="faq-a">Oui, Grow Lot propose une démonstration sur <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" rel="nofollow sponsored">grow-lot.com</a>.</p>
+  <p class="faq-a">Non. Grow Lot ne propose pas d'essai gratuit : l'entrée se fait par une <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" rel="nofollow sponsored">démonstration personnalisée</a>, puis un abonnement sans engagement à partir de 19 € HT/mois.</p>
 </div>
 
 <div class="faq-item">

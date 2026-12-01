@@ -20,7 +20,7 @@ Ce comparatif s’appuie sur les informations publiques consultées en août 202
 |---|---|---|
 | **Positionnement** | Fidélisation et gamification en point de vente | E-réputation, avis Google et campagnes marketing |
 | **Prix de référence** | dès 19 € HT/mois (Essentiel), 59 € HT/mois (Performance), Réseau sur devis | Free à 0 €, Starter à 39 € HT/mois ou 29 € HT/mois en annuel, Pro à 119 € HT/mois ou 89 € HT/mois en annuel |
-| **Essai gratuit** | Inscription disponible via le lien suivi | Offre Free sans carte bancaire |
+| **Essai gratuit** | Démo sur demande | Offre Free sans carte bancaire |
 | **Roue / animation** | Roue de récompenses 100 % gagnante | Jeu concours disponible sur les offres supérieures |
 | **Gamification** | Récompenses et mécanique de fidélisation | Jeu concours, moins orienté programme de fidélité récurrent |
 | **Avis Google** | Collecte intégrée à l’expérience de récompense | Centralisation des avis Google et TripAdvisor |

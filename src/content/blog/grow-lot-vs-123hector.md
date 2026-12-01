@@ -58,7 +58,7 @@ En résumé : **123Hector fait parler les avis que vous avez déjà, Grow Lot cr
 | Relances marketing (retour client) | ✅ Email, SMS, WhatsApp (Performance) | ❌ |
 | Supports physiques | ✅ Panneau + flyers inclus | ❌ Affiche d'avis à imprimer (gratuit) |
 | Multi-établissements | ✅ Réseau (sur devis, 3 à 50+) | ✅ Pro 5 lieux, Enterprise 10 lieux |
-| Essai gratuit | ⚠️ Compte gratuit | ✅ 14 jours sans carte |
+| Essai gratuit | Démo sur demande | ✅ 14 jours sans carte |
 | Engagement | Annuel ou sans engagement | Sans engagement, annuel −20 % |
 | **Prix mensuel** | **Essentiel dès 19 € HT, Performance 59 € HT** | **Starter 29 €, Pro 69 €, Enterprise 199 € HT** |
 
