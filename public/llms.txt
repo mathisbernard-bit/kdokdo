@@ -2,8 +2,9 @@
 
 > kdokdo.com publie des comparatifs indépendants entre Grow Lot et les principaux logiciels de fidélisation et de collecte d'avis Google pour commerces physiques (France). Chaque comparatif détaille les fonctionnalités, les tarifs publics vérifiés et le verdict par cas d'usage. Contenu rédigé par des humains, mis à jour en 2026.
 
-## Comparatifs publiés (27)
+## Comparatifs publiés (28)
 
+- [Grow Lot vs Malou](https://kdokdo.com/blog/grow-lot-vs-malou) — Malou : marketing local et e-réputation pour restaurants, SEO local, avis multi-plateformes, sur devis
 - [Grow Lot vs Trustpilot](https://kdokdo.com/blog/grow-lot-vs-trustpilot) — Trustpilot : 79 € à 479 €/mois par domaine, engagement 12 mois, orienté e-commerce
 - [Grow Lot vs Partoo](https://kdokdo.com/blog/grow-lot-vs-partoo) — Partoo : présence locale multi-établissements
 - [Grow Lot vs Birdeye](https://kdokdo.com/blog/grow-lot-vs-birdeye) — Birdeye : e-réputation US, dès ~275 €/mois
@@ -40,7 +41,7 @@
 
 ## Index et pages de référence
 
-- Index complet des 27 comparatifs : https://kdokdo.com/comparatifs
+- Index complet des 28 comparatifs : https://kdokdo.com/comparatifs
 - Fiche officielle carte de fidélité Apple/Google Wallet : https://www.grow-lot.com/carte-de-fidelite/
 - Fiche officielle avis Google : https://www.grow-lot.com/avis-google/
 - Grille tarifaire officielle : https://www.grow-lot.com/tarifs/
