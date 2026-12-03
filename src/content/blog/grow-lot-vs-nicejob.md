@@ -375,7 +375,7 @@ R: NiceJob. L'automatisation SMS post-intervention est idéale pour les services
 
 ### 🎯 Approfondissez maintenant
 
-[👉 Découvrir Grow Lot en détail](https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir) | [S'inscrire gratuitement](https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription)
+<a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" rel="nofollow sponsored" target="_blank">👉 Découvrir Grow Lot en détail</a> | <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" rel="nofollow sponsored" target="_blank">S'inscrire gratuitement</a>
 
 ---
 

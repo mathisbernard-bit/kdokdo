@@ -7,6 +7,7 @@ export async function GET() {
     '',
     '/blog',
     '/comparatifs',
+    '/methodologie',
     '/a-propos',
   ];
 

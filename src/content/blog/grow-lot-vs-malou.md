@@ -200,8 +200,8 @@ En résumé : **Grow Lot pour fidéliser et collecter des avis au comptoir, Malo
 ## Ressources et liens utiles
 
 - <a href="https://taap.it/RYNFv38" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-- [Tarifs officiels Grow Lot](https://www.grow-lot.com/tarifs/)
-- [Carte de fidélité Apple et Google Wallet](https://www.grow-lot.com/carte-de-fidelite/)
+- <a href="https://www.grow-lot.com/tarifs/" rel="nofollow sponsored" target="_blank">Tarifs officiels Grow Lot</a>
+- <a href="https://www.grow-lot.com/carte-de-fidelite/" rel="nofollow sponsored" target="_blank">Carte de fidélité Apple et Google Wallet</a>
 - [Site officiel Malou](https://www.malou.io/)
 - [Tarifs Malou](https://www.malou.io/tarifs)
 - [Fonctionnalité e-réputation Malou](https://www.malou.io/fonctionnalites/e-reputation)

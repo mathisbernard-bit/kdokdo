@@ -106,4 +106,4 @@ Smile.io pour e-commerce (3-6 mois), Grow Lot pour physique (6-12 mois mais plus
 
 **Votre choix dépend surtout de votre modèle** : boutique en ligne → Smile.io ; commerce physique → Grow Lot.
 
-**Prêt à passer à Grow Lot ?** [Demander une démo](https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo) — démonstration personnalisée, sans engagement.
+**Prêt à passer à Grow Lot ?** <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" rel="nofollow sponsored" target="_blank">Demander une démo</a> — démonstration personnalisée, sans engagement.

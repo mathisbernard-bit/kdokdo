@@ -4,6 +4,30 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const ogImage = 'https://kdokdo.com/og-default.png';
 const siteName = 'kdokdo';
 
+// --- Balises optimisées pour le SERP ---
+const trimWords = (s: string, max: number) => {
+  const words = s.split(' ');
+  let out = '';
+  for (const w of words) {
+    if ((out + ' ' + w).trim().length > max) break;
+    out = (out + ' ' + w).trim();
+  }
+  return out.replace(/\s+(et|de|la|le|les|des|du|pour|avec|en|sur|dans|par|au|aux|à)$/i, '');
+};
+const seoBase = (() => {
+  const colonCut = title.split(' : ')[0].trim();
+  if (colonCut.length >= 12 && colonCut.length <= 58) return colonCut;
+  const parenCut = title.split(/\s*[(—]\s*/)[0].trim();
+  if (parenCut.length >= 25 && parenCut.length <= 58) return parenCut;
+  return trimWords(title, 58);
+})();
+const shortTitle = seoBase.length <= 55 ? `${seoBase} | kdokdo` : seoBase;
+const shortDescription = (() => {
+  if (description.length <= 158) return description;
+  const cut = description.slice(0, 158);
+  return cut.slice(0, cut.lastIndexOf(' ')) + '…';
+})();
+
 const articleSchema = type === 'article' ? JSON.stringify({
   "@context": "https://schema.org",
   "@type": "Article",
@@ -34,8 +58,8 @@ const websiteSchema = JSON.stringify({
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title} | kdokdo</title>
-  <meta name="description" content={description} />
+  <title>{shortTitle}</title>
+  <meta name="description" content={shortDescription} />
   <link rel="canonical" href={canonicalURL} />
   <meta name="robots" content="index, follow" />
   <meta name="revisit-after" content="7 days" />
@@ -50,7 +74,7 @@ const websiteSchema = JSON.stringify({
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#16a34a" />
   <meta property="og:title" content={`${title} | kdokdo`} />
-  <meta property="og:description" content={description} />
+  <meta property="og:description" content={shortDescription} />
   <meta property="og:type" content={type === 'article' ? 'article' : 'website'} />
   <meta property="og:url" content={canonicalURL} />
   <meta property="og:image" content={ogImage} />
@@ -62,7 +86,7 @@ const websiteSchema = JSON.stringify({
   {type === 'article' && <meta property="article:author" content="Thomas Remy" />}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={`${title} | kdokdo`} />
-  <meta name="twitter:description" content={description} />
+  <meta name="twitter:description" content={shortDescription} />
   <meta name="twitter:image" content={ogImage} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -628,12 +652,10 @@ const websiteSchema = JSON.stringify({
   <header class="site-header">
     <a href="/" class="logo">kdok<em>do</em></a>
     <nav class="header-nav">
-      <a href="/blog">Articles</a>
       <a href="/comparatifs">Comparatifs</a>
+      <a href="/blog">Articles</a>
+      <a href="/methodologie">Méthodologie</a>
       <a href="/a-propos">À propos</a>
-      &nbsp;·&nbsp; <a href="/comparatifs">Tous les comparatifs</a>
-      &nbsp;·&nbsp; <a href="https://www.grow-lot.com/carte-de-fidelite/">Carte de fidélité</a>
-      &nbsp;·&nbsp; <a href="https://www.grow-lot.com/tarifs/">Tarifs</a>
     </nav>
   </header>
   <div class="page-wrap">
@@ -642,9 +664,11 @@ const websiteSchema = JSON.stringify({
   <footer class="site-footer">
     <p>
       <a href="/">kdokdo.com</a> — Comparatifs indépendants · Fidélisation &amp; avis Google pour commerces physiques
-      &nbsp;·&nbsp; <a href="/a-propos">À propos</a>
     </p>
-    <p style="margin-top:0.3rem">Contenu rédigé par des humains · Liens affiliés signalés</p>
+    <p>
+      <a href="/comparatifs">Comparatifs</a> · <a href="/methodologie">Méthodologie</a> · <a href="/a-propos">À propos</a>
+    </p>
+    <p style="margin-top:0.3rem">Site édité par l'équipe Grow Lot · Contenu rédigé par des humains · Liens affiliés signalés</p>
   </footer>
 </body>
 </html>

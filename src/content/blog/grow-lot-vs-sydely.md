@@ -129,8 +129,8 @@ Dans les deux cas, faites la démonstration avec votre matériel : ajoutez une c
 - [Sydely, site officiel et présentation du produit](https://sydely.com/)
 - [Sydely, mentions légales](https://sydely.com/legal)
 - [Sydely, conditions générales de vente et d'utilisation](https://sydely.com/cgv)
-- [Grow Lot, tarifs officiels](https://grow-lot.com/#section-prix)
-- [Grow Lot, mentions légales](https://grow-lot.com/mentions-legales)
+- <a href="https://www.grow-lot.com/tarifs/" rel="nofollow sponsored" target="_blank">Grow Lot, tarifs officiels</a>
+- <a href="https://www.grow-lot.com/mentions-legales" rel="nofollow sponsored" target="_blank">Grow Lot, mentions légales</a>
 
 ## FAQ
 

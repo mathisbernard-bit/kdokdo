@@ -151,8 +151,8 @@ Dans les deux cas, faites le test avec votre matériel : scannez le QR code sur 
 - [Fidme, mentions légales](https://www.fidme.com/mentions-legales/)
 - [Fidme, conditions générales de vente 2026](https://www.fidme.com/cgv-2026/)
 - [Fidme, présentation de l'application](https://www.fidme.com/nos-services/app-fidme/)
-- [Grow Lot, tarifs officiels](https://grow-lot.com/#section-prix)
-- [Grow Lot, mentions légales](https://grow-lot.com/mentions-legales)
+- <a href="https://www.grow-lot.com/tarifs/" rel="nofollow sponsored" target="_blank">Grow Lot, tarifs officiels</a>
+- <a href="https://www.grow-lot.com/mentions-legales" rel="nofollow sponsored" target="_blank">Grow Lot, mentions légales</a>
 
 Pour prolonger la comparaison, nos autres analyses : [Grow Lot vs Comeback](/blog/grow-lot-vs-comeback), [Grow Lot vs Sydely](/blog/grow-lot-vs-sydely) et [Grow Lot vs Loyalzoo](/blog/grow-lot-vs-loyalzoo).
 

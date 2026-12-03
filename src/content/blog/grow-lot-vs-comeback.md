@@ -150,8 +150,8 @@ Dans les deux cas, faites la démonstration avec votre matériel : ajoutez une c
 - [Comeback, conditions générales de vente](https://getcomeback.fr/cgv)
 - [Comeback, mentions légales](https://getcomeback.fr/mentions-legales)
 - [Comeback, carte de fidélité pour les franchises](https://getcomeback.fr/carte-fidelite/franchise)
-- [Grow Lot, tarifs officiels](https://grow-lot.com/#section-prix)
-- [Grow Lot, mentions légales](https://grow-lot.com/mentions-legales)
+- <a href="https://www.grow-lot.com/tarifs/" rel="nofollow sponsored" target="_blank">Grow Lot, tarifs officiels</a>
+- <a href="https://www.grow-lot.com/mentions-legales" rel="nofollow sponsored" target="_blank">Grow Lot, mentions légales</a>
 
 Pour prolonger la comparaison, nos autres analyses : [Grow Lot vs Sydely](/blog/grow-lot-vs-sydely), [Grow Lot vs Kadow Club](/blog/grow-lot-vs-kadow-club) et [Grow Lot vs Riwil](/blog/grow-lot-vs-riwil).
 
