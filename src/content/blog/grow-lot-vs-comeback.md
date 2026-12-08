@@ -2,13 +2,14 @@
 title: "Grow Lot vs Comeback : quel outil de fidélisation choisir pour votre commerce en 2026 ?"
 description: "Comparatif Grow Lot vs Comeback : carte Wallet, relances automatiques, avis Google, mini-jeux, prix TTC contre HT et coût réel sur 12 mois. Verdict par type de commerce."
 date: "2026-11-20"
+updated: "2026-12-08"
 tags: ["fidélisation", "comparatif", "Comeback", "Grow Lot", "carte de fidélité", "avis Google"]
 author: "Thomas Remy"
 faq:
   - question: "Comeback est-il vraiment gratuit ?"
     answer: "Non. Les pages du site de Comeback affichent parfois le mot « gratuit » dans leur titre, mais les conditions générales de vente sont explicites : « Il n'existe pas d'offre gratuite ». Le dispositif réel est un essai de 30 jours avec carte bancaire, sans prélèvement, qui se transforme automatiquement en abonnement Business à 29,99 € TTC/mois si vous ne résiliez pas avant la fin."
   - question: "Comeback collecte-t-il des avis Google ?"
-    answer: "Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs. Le dépôt d'un avis reste libre et sans lien avec le gain du jeu."
+    answer: "Non. Comeback ne documente pas de collecte d'avis Google : son périmètre couvre la carte Wallet, les mini-jeux, les relances et le parrainage. Grow Lot intègre la collecte et la réponse aux avis."
   - question: "Quel est le moins cher entre Grow Lot et Comeback sur douze mois ?"
     answer: "Comeback est moins cher si vous cherchez uniquement une carte de fidélité : 288 € TTC par an en Business (240 € HT), soit 24 € TTC/mois en formule annuelle, et 144 € TTC par an en Pro. Grow Lot démarre à 228 € HT par an (273,60 € TTC) pour l'offre Essentiel, qui ajoute quatre jeux et la collecte d'avis. À périmètre strictement fidélité, Comeback gagne ; à périmètre fidélité plus avis Google, Grow Lot évite un second abonnement."
   - question: "Faut-il télécharger une application avec Comeback ?"
@@ -19,7 +20,6 @@ faq:
     answer: "Oui, techniquement rien ne l'empêche, et c'est la configuration logique si la carte Comeback vous plaît mais que les avis Google comptent pour votre visibilité locale. Le budget cumulé dépasse alors celui de Grow Lot Performance, qui réunit fidélisation, fiche Google connectée et réponses aux avis dans un seul abonnement à 59 € HT/mois."
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous cherchez un programme de fidélité pour votre commerce, et deux noms reviennent dans vos recherches : **Grow Lot** et **Comeback**. Les deux partent du même constat, très juste : la carte en carton se perd, l'application dédiée ne se télécharge pas, et le téléphone du client est déjà dans sa poche. Mais les deux outils ne répondent pas à la même question. Comeback construit une carte de fidélité Wallet très propre, avec des relances automatiques et un tableau de bord en euros. Grow Lot ajoute à cette base un parcours de jeu et une collecte d'avis Google.
 
@@ -83,7 +83,7 @@ Ce n'est pas un oubli : c'est un choix de périmètre, cohérent avec la promess
 
 Grow Lot intègre ce parcours au produit : après le jeu, le client est invité à laisser un avis. L'offre Performance connecte la fiche Google, permet de répondre aux avis et fournit une analyse IA des retours, ce qui alimente aussi l'audit de visibilité IA inclus.
 
-Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
+Un point de vigilance, valable pour tous les outils du marché : le filtrage des avis par note avant redirection vers Google, présenté comme un « filtre intelligent », est une pratique que les règles de Google encadrent strictement. La ligne à tenir est constante : on invite un client à donner un avis honnête, on ne conditionne jamais une récompense à un avis positif, et on ne dissuade personne de publier un retour négatif.
 
 **À retenir :** si les avis Google sont un objectif en soi, Comeback vous laissera la partie manuelle. Si vous voulez un seul abonnement pour la fidélité et la réputation locale, c'est le terrain de Grow Lot.
 

@@ -3,13 +3,13 @@ title: "Grow Lot vs Smile.io : quel outil de fidélisation choisir pour votre co
 description: "Comparatif détaillé entre Grow Lot et Smile.io pour les commerces physiques. Analysez les forces, faiblesses et tarification de ces deux plateformes de fidélisation."
 author: "Thomas Remy"
 date: "2026-05-23"
+updated: "2026-12-08"
 slug: "grow-lot-vs-smileio"
 category: "Comparatifs"
 tags: ["Fidélisation", "Loyalty", "E-commerce", "Commerce physique"]
 image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=630&fit=crop"
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 ## Introduction
 

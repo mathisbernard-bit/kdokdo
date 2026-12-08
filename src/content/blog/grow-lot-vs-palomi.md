@@ -2,6 +2,7 @@
 title: "Grow Lot vs Palomi : quel programme de fidélité choisir pour votre commerce en 2026 ?"
 description: "Comparatif Grow Lot et Palomi pour les commerces de proximité : cartes Apple et Google Wallet, roue, avis Google, automatisations, multi-boutiques et tarifs vérifiés."
 date: "2026-10-31"
+updated: "2026-12-08"
 tags: ["fidélisation", "carte fidélité Wallet", "comparatif", "Palomi", "Grow Lot"]
 author: "Thomas Remy"
 faq:
@@ -19,7 +20,6 @@ faq:
     answer: "Au 31 octobre 2026, la page tarifaire officielle de Palomi affiche une formule gratuite jusqu'à 75 membres, Pro à 29 € HT/mois jusqu'à 500 membres et Business à 59 € HT/mois avec membres illimités. Les prix et limites peuvent évoluer."
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Choisir un programme de fidélité pour un commerce de proximité ne se résume plus à comparer une carte papier et une application. Les clients attendent un parcours simple sur leur téléphone, tandis que les commerçants cherchent à faire revenir leur clientèle sans ajouter une tâche quotidienne à l'équipe.
 
@@ -84,7 +84,7 @@ Palomi affiche un module de booster d'avis Google et des SMS automatiques post-v
 
 Point important pour les deux solutions : Google interdit les avis rémunérés ou incités et les pratiques consistant à solliciter sélectivement des avis positifs. Une récompense doit être associée à la participation à une animation ou à un programme de fidélité, jamais conditionnée à la publication d'un avis, à sa note ou à son contenu. Laissez chaque client libre de déposer un avis, quel que soit son retour.
 
-Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
+Pour comparer les outils, vérifiez précisément : le moment où l'avis est demandé, le texte affiché, les éventuels filtres, et la façon dont les commentaires privés sont distingués des avis publics. La conformité du dispositif est aussi importante que son potentiel de collecte.
 
 ## 5. Automatisations et canaux de communication
 

@@ -12,6 +12,8 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
+const updatedRaw = post.data.updated || post.data.date;
+const updatedLabel = new Date(updatedRaw).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 const { Content } = await post.render();
 const tags = post.data.tags || [];
 
@@ -49,6 +51,10 @@ const related = allPosts
           <span>{post.data.title}</span>
         </nav>
         <h1>{post.data.title}</h1>
+        <p class="article-updated">Mis à jour le {updatedLabel}</p>
+        <div class="transparency-note">
+          <p><strong>Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés.</strong> Vérifiez les tarifs à jour sur le site de chaque éditeur.</p>
+        </div>
         <div class="article-meta">
           <span>Par Thomas Remy</span>
           <span>·</span>

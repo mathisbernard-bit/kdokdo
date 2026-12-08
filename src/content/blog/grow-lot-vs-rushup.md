@@ -3,10 +3,10 @@ title: "Grow Lot vs RushUp : quel outil choisir pour fidéliser ses clients en 2
 description: "Comparatif 2026 entre Grow Lot et RushUp : jeu QR code, avis Google, fidélisation, rappels automatiques, IA, fichier clients et prix pour les commerces."
 author: "Thomas Remy"
 date: "2026-08-11"
+updated: "2026-12-08"
 image: "/og-default.png"
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 ## Grow Lot vs RushUp : le comparatif 2026
 
@@ -140,7 +140,7 @@ Oui. Le QR code sert de point d'entrée vers le jeu et le parcours d'engagement.
 
 **Peut-on offrir une récompense en échange d'un avis Google ?**
 
-Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
+Il faut éviter de conditionner la récompense à un avis positif ou de filtrer les clients mécontents. Présentez clairement la demande, laissez le client choisir librement et vérifiez les règles Google ainsi que les obligations applicables à votre activité.
 
 **Quel outil choisir pour un restaurant ?**
 

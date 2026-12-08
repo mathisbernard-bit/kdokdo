@@ -1,12 +1,12 @@
 ---
 title: "Grow Lot vs Up Review : quel outil choisir pour fidéliser ses clients en 2026 ?"
-description: "Comparatif 2026 entre Grow Lot et Up Review : fidélisation, avis Google, gamification, QR codes, SMS, IA et prix pour les commerces physiques."
+description: "Comparatif 2026 entre Grow Lot et Up Review : fidélisation, avis Google, gamification, QR codes, IA et prix pour les commerces physiques."
 author: "Thomas Remy"
 date: "2026-10-07"
+updated: "2026-12-08"
 image: "/og-default.png"
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 ## Grow Lot vs Up Review : le comparatif 2026
 

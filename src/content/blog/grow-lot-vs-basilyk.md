@@ -2,11 +2,12 @@
 title: "Grow Lot vs Basilyk : quel outil de fidélisation choisir pour votre commerce en 2026 ?"
 description: "Comparatif complet entre Grow Lot et Basilyk : gamification, avis Google, fidélisation, prix, collecte et gestion des avis Google. Notre verdict pour les commerces physiques."
 date: "2026-04-30"
+updated: "2026-12-08"
 tags: ["avis Google", "fidélisation", "comparatif", "Basilyk", "Grow Lot"]
 author: "Thomas Remy"
 faq:
-  - question: "Basilyk propose-t-il une collecte et gestion des avis Google ?"
-    answer: "Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs. Le dépôt d'un avis reste libre et sans lien avec le gain du jeu."
+  - question: "Basilyk collecte-t-il les avis Google ?"
+    answer: "Non. Basilyk ne documente pas de collecte d'avis Google ; son périmètre est le jeu et la fidélisation en point de vente. Grow Lot intègre la collecte et la réponse aux avis."
   - question: "Grow Lot propose-t-il un essai gratuit ?"
     answer: "Non. Grow Lot ne propose pas d'essai gratuit : l'entrée se fait par une démonstration personnalisée, puis un abonnement sans engagement à partir de 19 € HT/mois."
   - question: "Basilyk fonctionne-t-il uniquement avec des QR codes ?"
@@ -19,7 +20,6 @@ faq:
     answer: "Non. Basilyk collecte les données clients (prénom, e-mail, téléphone) mais ne propose pas de relances email intégrées. L'export Excel est conseillé pour relancer manuellement."
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous cherchez à booster vos avis Google et fidéliser vos clients grâce à la gamification ? **Grow Lot** et **Basilyk** proposent tous les deux des jeux (roue de la fortune, QR codes, concours) pour engager vos clients en point de vente. Mais sous cette ressemblance de surface, les deux outils n'ont pas la même ambition ni le même niveau de sophistication.
 
@@ -94,7 +94,7 @@ C'est probablement la fonctionnalité la plus stratégique pour tout commerçant
 
 Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
 
-Basilyk, selon son propre guide, encourage les clients à laisser des avis en échange d'une contrepartie. Mais si un client est mécontent — d'un service, d'un produit, de l'attente — rien ne l'empêche de laisser une étoile directement sur Google après avoir scanné le QR code.
+Basilyk documente dans son guide un parcours qui associe jeu et demande d'avis. Grow Lot sépare les deux étapes : le lot récompense la participation, la demande d'avis reste libre et sans contrepartie.
 
 
 ---
@@ -152,8 +152,8 @@ Pour la grande majorité des commerçants qui veulent un **impact mesurable sur 
 ## Questions fréquentes
 
 <div class="faq-item">
- <p class="faq-q">Basilyk propose-t-il une collecte et gestion des avis Google ?</p>
- <p class="faq-a">Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs. Le dépôt d'un avis reste libre et sans lien avec le gain du jeu.</p>
+ <p class="faq-q">Basilyk collecte-t-il les avis Google ?</p>
+ <p class="faq-a">Non. Basilyk ne documente pas de collecte d'avis Google ; son périmètre est le jeu et la fidélisation en point de vente. Grow Lot intègre la collecte et la réponse aux avis.</p>
 </div>
 
 <div class="faq-item">

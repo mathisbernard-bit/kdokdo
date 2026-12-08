@@ -2,6 +2,7 @@
 title: "Grow Lot vs Earnly : quel programme de fidélité QR code pour votre commerce en 2026 ?"
 description: "Comparatif 2026 entre Grow Lot et Earnly : prix (19 € vs 59,90 € HT/mois), fidélité par points et relances push contre roue de la fortune, avis Google, carte Wallet et relances SMS. Lequel choisir pour votre commerce ?"
 date: "2026-10-27"
+updated: "2026-12-08"
 tags: ["fidélisation", "comparatif", "Earnly", "Grow Lot", "avis Google", "programme fidélité", "QR code"]
 faq:
   - question: "Quel est le prix d'Earnly ?"
@@ -18,7 +19,6 @@ faq:
     answer: "Les deux ciblent les mêmes métiers (boulangerie, institut de beauté, salon, restaurant, caviste…). Earnly si vous voulez une fidélité pure par points, sans matériel, sans engagement, et être visible sur la carte de l'app Earnly. Grow Lot si votre priorité est aussi la note Google : roue de la fortune au comptoir, avis collectés dans la foulée, carte Wallet, relances email — dès 19 € HT/mois."
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous voulez faire revenir vos clients plus souvent ? **Grow Lot** et **Earnly** sont deux solutions françaises qui installent un QR code au comptoir — et font deux paris très différents sur ce qui ramène le client. Earnly structure la fidélité : des points crédités à chaque scan, des récompenses à échéance, des relances push segmentées. Grow Lot déclenche la fidélité : 4 jeux (roue, quiz, Candy Pop, Tic Tac Toe), dont une roue 100 % gagnante à chaque passage, un gain immédiat — et l'avis Google collecté dans la foulée.
 

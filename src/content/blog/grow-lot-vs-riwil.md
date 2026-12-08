@@ -2,6 +2,7 @@
 title: "Grow Lot vs Riwil : quel outil de fidélisation choisir pour votre commerce en 2026 ?"
 description: "Comparatif complet entre Grow Lot et Riwil : fonctionnalités, prix, collecte et gestion des avis Google, relances marketing. Notre verdict pour les commerces physiques en 2026."
 date: "2026-04-18"
+updated: "2026-12-08"
 tags: ["avis Google", "fidélisation", "comparatif", "Riwil", "Grow Lot"]
 author: "Thomas Remy"
 faq:
@@ -15,11 +16,10 @@ faq:
     answer: "Grow Lot est particulièrement efficace pour la restauration : +120 avis/mois et +20 % de chiffre d'affaires en moyenne selon les données clients."
   - question: "Grow Lot est-il disponible en plusieurs langues ?"
     answer: "Oui, la plateforme est disponible en français, anglais et espagnol."
-  - question: "Riwil propose-t-il une collecte et gestion des avis Google ?"
+  - question: "Riwil collecte-t-il les avis Google ?"
     answer: "Non, Riwil ne propose pas de collecte et gestion des avis Google. Les clients mécontents peuvent publier directement sur votre fiche Google."
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous hésitez entre **Grow Lot** et **Riwil** pour booster vos avis Google ? Ces deux solutions françaises utilisent la roue de la fortune et le QR code pour engager vos clients — mais elles ne jouent pas du tout dans la même catégorie.
 
@@ -83,7 +83,7 @@ Riwil reste la solution la moins chère à 9 €/mois. Pour un commerçant au bu
 Cependant, avec le nouveau tarif Essentiel de Grow Lot à **19 € HT/mois** (avec engagement annuel, ou 29 € HT/mois sans engagement), l'écart avec Riwil n'est plus que de 10 € HT par mois. Pour cette différence minime, Grow Lot inclut déjà le panneau de comptoir personnalisé, la carte de fidélité Apple et Google Wallet, 4 jeux dans un hub, 20 visuels IA par mois et la collecte et gestion des avis Google.
 
 Pour les commerces voulant la suite complète, l'offre **Performance à 59 € HT/mois** (79 € HT sans engagement) regroupe ce que vous paieriez séparément chez plusieurs prestataires :
-- Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
+- La collecte d'avis Google et la réponse à tous les retours
 - La relance marketing intégrée (5 000 emails/mois)
 - L'analyse IA des avis et l'audit de visibilité IA
 - 500 flyers offerts en plus du panneau de comptoir
@@ -186,8 +186,8 @@ Pour la grande majorité des commerçants qui prennent leur marketing local au s
 </div>
 
 <div class="faq-item">
- <p class="faq-q">Riwil propose-t-il une collecte et gestion des avis Google ?</p>
- <p class="faq-a">Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs. Le dépôt d'un avis reste libre et sans lien avec le gain du jeu.</p>
+ <p class="faq-q">Riwil collecte-t-il les avis Google ?</p>
+ <p class="faq-a">Non. Riwil se concentre sur la carte de fidélité et les relances, sans collecte d'avis Google documentée. Grow Lot intègre la collecte et la réponse aux avis dans son offre Performance.</p>
 </div>
 
 <div class="faq-item">

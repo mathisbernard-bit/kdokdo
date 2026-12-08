@@ -64,15 +64,14 @@ Nombreux sont les outils qui incitent les clients à laisser un avis directement
 
 ### La solution
 
-**Implémenter une collecte et gestion des avis Google** : créer une étape intermédiaire où les clients insatisfaits peuvent exprimer leur mécontentement *avant* de publier sur Google.
+**Mettre en place une collecte d'avis Google** : inviter chaque client à laisser un avis après son passage, et répondre à tous les retours, positifs comme négatifs.
 
 Par exemple :
-1. Client joue à la roue → obtient une récompense
-2. Question post-jeu : "Souhaitez-vous laisser un avis ?"
-3. **Si satisfait** (4-5 ⭐) → lien direct vers Google
-4. **Si insatisfait** (1-3 ⭐) → formulaire interne pour corriger avant publication
+1. Le client joue et obtient un lot à récupérer lors de sa prochaine visite
+2. Après le jeu, il est invité à laisser un avis sur votre fiche Google, sans contrepartie
+3. Vous répondez à chaque retour, positif comme négatif, depuis le même outil
 
-Résultat : **96% des avis publiés sont positifs**, et vous avez l'opportunité de corriger les problèmes internes.
+Résultat : une note qui progresse grâce à des avis réguliers et authentiques, et des problèmes détectés avant qu'ils ne s'installent.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Grow Lot vs Fidme : carte à tampons dans une app ou fidélité sans application en 2026 ?"
 description: "Comparatif Grow Lot vs Fidme : Fidme Stamps gratuit jusqu'à 9 points de vente, carte à tampons dans l'application, avis Google absent, coût réel sur 12 mois et verdict par commerce."
 date: "2026-11-24"
+updated: "2026-12-08"
 tags: ["fidélisation", "comparatif", "Fidme", "Grow Lot", "carte de fidélité", "avis Google"]
 author: "Thomas Remy"
 faq:
@@ -19,7 +20,6 @@ faq:
     answer: "Techniquement oui, et c'est même une combinaison défendable si vous voulez capter les utilisateurs déjà présents dans l'application Fidme tout en collectant des avis Google avec Grow Lot. Le risque est de fragmenter votre programme entre deux cartes et deux fichiers clients, avec deux expériences différentes au comptoir."
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous cherchez un programme de fidélité pour votre commerce, et vous êtes tombé sur **Fidme**, souvent cité comme la solution gratuite. Le constat est tentant : une application installée sur des millions de téléphones, une carte à tampons numérique, et un tarif affiché à zéro euro. En face, **Grow Lot** ne cache pas son prix, à partir de 19 € HT/mois, et promet autre chose qu'une carte : un jeu au comptoir et des avis Google.
 
@@ -84,7 +84,11 @@ Les pages publiques de Fidme Stamps décrivent une carte à tampons, un QR code 
 
 Ce n'est pas une critique gratuite, c'est un périmètre. Fidme vend de la fidélité et de l'audience ; la réputation locale n'entre pas dans son produit pour les commerces de proximité. Si votre objectif est de faire remonter votre établissement dans les résultats locaux, il vous faudra un second outil, donc un second abonnement, et deux parcours à expliquer à votre équipe.
 
+Grow Lot place cette étape dans le même geste : après le jeu, le client est invité à laisser un avis, et l'offre Performance connecte votre fiche Google, permet de répondre aux avis et fournit une analyse IA des retours.
+
 Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
+
+Un point de vigilance, car il engage votre responsabilité : les règles de Google interdisent de décourager les avis négatifs, et une récompense ne doit jamais être conditionnée à un avis positif. Quel que soit l'outil, invitez tous vos clients à donner un avis honnête et répondez à tous les retours.
 
 
 ## 4. Prix : Fidme est gratuit, et ce n'est pas un piège

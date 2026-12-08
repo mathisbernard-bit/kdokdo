@@ -2,6 +2,7 @@
 title: "Grow Lot vs Sydely : carte de fidélité Wallet, prix et avis Google en 2026"
 description: "Comparatif Grow Lot vs Sydely : carte de fidélité Apple et Google Wallet, tampons ou points, notifications, collecte d'avis Google, prix réels sur 12 mois et verdict par commerce."
 date: "2026-11-16"
+updated: "2026-12-08"
 tags: ["fidélisation", "comparatif", "Sydely", "Grow Lot", "carte de fidélité", "Wallet"]
 author: "Thomas Remy"
 faq:
@@ -19,7 +20,6 @@ faq:
     answer: "Sydely indique que les clients et leurs cartes restent dans le compte et restent consultables après l'arrêt, mais que les tampons ne sont plus crédités. Vérifiez ce point contractuellement avant de souscrire."
 ---
 
-> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous cherchez une carte de fidélité numérique pour votre commerce, et vous hésitez entre **Grow Lot** et **Sydely** ? Les deux produits partent du même constat : la carte papier se perd, l'application dédiée ne se télécharge pas, et le téléphone du client est déjà là. Mais les deux outils ne répondent pas à la même question. Sydely construit une carte de fidélité Wallet, très proprement, et s'arrête là. Grow Lot ajoute à la carte un parcours de jeu et une collecte d'avis Google.
 
