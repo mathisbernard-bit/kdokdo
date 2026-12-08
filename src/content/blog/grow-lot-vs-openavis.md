@@ -1,6 +1,6 @@
 ---
 title: "Grow Lot vs OpenAvis : quel outil pour collecter plus d'avis Google en 2026 ?"
-description: "Comparatif 2026 entre Grow Lot et OpenAvis : prix (19 € vs 29 €/mois), collecte d'avis Google, QR code, filtre d'avis, IA, fidélisation en magasin. Lequel choisir pour votre commerce ?"
+description: "Comparatif 2026 entre Grow Lot et OpenAvis : prix (19 € vs 29 €/mois), collecte d'avis Google, QR code, collecte et gestion des avis Google, IA, fidélisation en magasin. Lequel choisir pour votre commerce ?"
 date: "2026-10-19"
 tags: ["fidélisation", "comparatif", "OpenAvis", "Grow Lot", "avis Google", "avis clients", "e-réputation"]
 author: "Thomas Remy"
@@ -10,20 +10,22 @@ faq:
   - question: "OpenAvis propose-t-il une offre gratuite ?"
     answer: "Oui. Le plan Gratuit d'OpenAvis inclut une page de collecte personnalisée, un QR code téléchargeable, jusqu'à 3 avis par mois et la redirection Google, sans carte bancaire. Il sert surtout à tester le concept : au-delà de 3 avis/mois, il faut passer en Starter à 29 €/mois. Grow Lot n'a pas de palier gratuit mais son offre Essentiel à 19 € HT/mois comprend la collecte illimitée, le panneau de comptoir et la carte de fidélité Wallet."
   - question: "OpenAvis fidélise-t-il les clients, comme Grow Lot ?"
-    answer: "Non. OpenAvis est un outil 100 % centré sur les avis Google : il ne comporte ni roue de la fortune, ni jeu, ni carte de fidélité, ni relances marketing régulières. Grow Lot combine la collecte d'avis et la fidélisation : roue 100 % gagnante, hub de 4 jeux, carte Apple et Google Wallet, relances email, SMS et WhatsApp."
-  - question: "OpenAvis filtre-t-il les avis négatifs ?"
-    answer: "Oui : c'est son mécanisme central. Les notes 4-5 étoiles sont redirigées vers Google (ou Trustpilot/Tripadvisor selon le plan), les notes 1-3 étoiles restent privées et sont suivies en interne. Grow Lot applique la même protection via son filtre intelligent : les avis insatisfaits partent dans un canal de résolution interne, le client est écouté et le problème résolu avant qu'une trace publique ne dégrade la note."
+    answer: "Non. OpenAvis est un outil 100 % centré sur les avis Google : il ne comporte ni roue de la fortune, ni jeu, ni carte de fidélité, ni relances marketing régulières. Grow Lot combine la collecte d'avis et la fidélisation : roue 100 % gagnante, hub de 4 jeux, carte Apple et Google Wallet, relances email."
+  - question: "Comment Grow Lot gère-t-il les avis Google ?"
+    answer: "Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs. Le dépôt d'un avis reste libre et sans lien avec le gain du jeu."
   - question: "OpenAvis envoie-t-il des SMS et des emails automatiques ?"
-    answer: "Oui. OpenAvis automatise les demandes d'avis par séquences email (jusqu'à 5 relances en Pro) et par SMS après la visite ou l'intervention. Grow Lot propose les relances dans son offre Performance (5 000 emails/mois + SMS et WhatsApp), intégrées à un parcours de fidélisation au comptoir plutôt qu'à un tunnel de collecte à distance."
+    answer: "Oui. OpenAvis automatise les demandes d'avis par séquences email (jusqu'à 5 relances en Pro) et par SMS après la visite ou l'intervention. Grow Lot propose les relances dans son offre Performance (5 000 emails/mois), intégrées à un parcours de fidélisation au comptoir plutôt qu'à un tunnel de collecte à distance."
   - question: "Quel outil choisir pour un artisan qui se déplace ?"
     answer: "OpenAvis a un vrai argument pour les itinérants : un SMS envoyé à la fin de l'intervention, le client note en 30 secondes depuis son téléphone. Grow Lot est pensé pour le point de vente (comptoir, salle, caisse) : QR code sur panneau, roue de la fortune, fidélisation sur place. Un artisan avec peu de passage en boutique peut préférer OpenAvis ; un commerce physique qui reçoit ses clients a tout intérêt à animer la collecte sur place avec Grow Lot."
 ---
+
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous voulez plus d'avis Google et une note qui convertit ? **Grow Lot** et **OpenAvis** visent le même objectif, tous deux depuis la France, tous deux avec des tarifs publics accessibles aux TPE. Mais ils n'attaquent pas le problème au même endroit : OpenAvis automatise la demande d'avis à distance (QR code, email, SMS), quand Grow Lot transforme d'abord le comptoir en machine à fidélité — l'avis Google en découle.
 
 **OpenAvis** est un logiciel SaaS français lancé récemment, aujourd'hui revendiqué par plus de 500 établissements. Son mécanisme : le client note en 30 secondes, les avis 4-5 étoiles partent sur Google (ou Trustpilot, Tripadvisor), les insatisfaits restent en privé. Tarifs affichés : gratuit (3 avis/mois), puis 29 € et 49 €/mois, sans engagement.
 
-**Grow Lot** est une solution française pour les commerces physiques : roue de la fortune 100 % gagnante et hub de 4 jeux, carte de fidélité Apple et Google Wallet, canal de résolution interne pour les insatisfactions, relances email, SMS et WhatsApp, supports physiques au comptoir. À partir de 19 € HT/mois.
+**Grow Lot** est une solution française pour les commerces physiques : roue de la fortune 100 % gagnante et hub de 4 jeux, carte de fidélité Apple et Google Wallet, canal de résolution interne pour les insatisfactions, relances email, supports physiques au comptoir. À partir de 19 € HT/mois.
 
 Ce comparatif s'appuie sur les informations publiques consultées en octobre 2026 (site officiel OpenAvis, grille tarifaire publique). Les tarifs peuvent évoluer : vérifiez toujours les conditions affichées par chaque éditeur avant de vous abonner.
 
@@ -31,9 +33,9 @@ Ce comparatif s'appuie sur les informations publiques consultées en octobre 202
 
 ## En bref : deux philosophies de la collecte d'avis
 
-**OpenAvis** industrialise la demande d'avis : page de collecte personnalisée, QR code à télécharger, séquences email automatiques, SMS envoyé dès la fin de la visite ou de l'intervention. L'étoile est notée d'abord, publiée ensuite : les 4-5★ vont sur Google, les 1-3★ restent privées avec un suivi de statut. L'outil ajoute un score de visibilité locale /100, des publications Google Business générées par IA et une « fiche pro » en ligne. C'est un pur outil d'acquisition d'avis, pensé aussi bien pour l'artisan itinérant que pour la boutique.
+Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
 
-**Grow Lot** part du point de vente : le client scanne au comptoir, joue à la roue de la fortune 100 % gagnante, gagne un lot garanti, enregistre sa carte de fidélité dans son Apple ou Google Wallet — et laisse un avis dans la foulée. Le filtre intelligent d'avis protège la note Google (les insatisfactions partent dans un canal de résolution interne), et les relances email, SMS et WhatsApp font revenir les clients dans le commerce. C'est une suite de fidélisation dont l'avis Google est un pilier, pas la seule colonne.
+**Grow Lot** part du point de vente : le client scanne au comptoir, joue à la roue de la fortune 100 % gagnante, gagne un lot garanti, enregistre sa carte de fidélité dans son Apple ou Google Wallet — et laisse un avis dans la foulée. La gestion des avis Google protège la note Google (les insatisfactions partent dans un canal de résolution interne), et les relances email font revenir les clients dans le commerce. C'est une suite de fidélisation dont l'avis Google est un pilier, pas la seule colonne.
 
 En résumé : **OpenAvis collecte l'avis, Grow Lot collecte l'avis et fidélise le client.**
 
@@ -47,7 +49,6 @@ En résumé : **OpenAvis collecte l'avis, Grow Lot collecte l'avis et fidélise 
 |---|---|---|
 | Collecte d'avis Google | ✅ Cœur du produit (au comptoir) | ✅ Cœur du produit (QR, email, SMS) |
 | QR code de collecte | ✅ Panneau de comptoir personnalisé inclus | ✅ QR code téléchargeable (kit) |
-| Filtre d'avis négatifs | ✅ Canal de résolution interne | ✅ 4-5★ publiées, 1-3★ privées |
 | Redirection multi-plateformes | ⚠️ CTA multi-plateformes | ✅ Google + Trustpilot/Tripadvisor (Pro) |
 | Roue de la fortune / gamification | ✅ 100 % gagnante, hub de 4 jeux | ❌ |
 | Carte de fidélité numérique | ✅ Apple et Google Wallet | ❌ |
@@ -82,7 +83,7 @@ La grille OpenAvis, consultée en octobre 2026, est simple et publique :
 Grow Lot :
 
 - **Essentiel** : 19 € HT/mois avec engagement annuel (29 € HT/mois sans engagement). Panneau de comptoir personnalisé inclus, carte de fidélité Wallet, hub de 4 jeux, 2 actions au choix, 20 visuels IA/mois, anti-triche.
-- **Performance** (recommandée) : 59 € HT/mois avec engagement annuel (79 € HT/mois sans engagement). Ajoute actions illimitées, fiche Google connectée, 5 000 emails/mois + SMS et WhatsApp, analyse IA des avis, audit IA, widgets et support prioritaire. Panneau + 500 flyers inclus.
+- **Performance** (recommandée) : 59 € HT/mois avec engagement annuel (79 € HT/mois sans engagement). Ajoute actions illimitées, fiche Google connectée, 5 000 emails/mois, analyse IA des avis, audit IA, widgets et support prioritaire. Panneau + 500 flyers inclus.
 - **Réseau** : sur devis, pour 3 à 50+ établissements.
 
 Lecture honnête : OpenAvis offre un palier gratuit utile pour tester, et son Starter à 29 €/mois reste abordable. Mais dès qu'on veut du volume (avis illimités), Grow Lot est **moins cher à fonctionnalités comparables** : 19 € HT/mois en Essentiel contre 29 €/mois en Starter, et 59 € HT/mois en Performance (réponses IA, SMS, WhatsApp, fiche connectée) contre 49 €/mois en Pro OpenAvis, sans comparables côté fidélisation. À l'année, l'écart de prix finance un écart de périmètre : OpenAvis cible l'avis, Grow Lot cible l'avis **et** le retour du client.
@@ -101,7 +102,7 @@ C'est efficace, bien pensé, et le site fait un réel effort de pédagogie (guid
 
 Grow Lot n'envoie pas une demande d'avis dans le vide : il crée une interaction sur place. Le client scanne le panneau de comptoir, fait tourner la roue de la fortune, gagne un lot garanti — et c'est depuis cette position de gratitude que l'invitation à laisser un avis Google est formulée, séparément, sans contrepartie. Les insatisfactions, elles, sont orientées vers un canal de résolution interne : le commerce garde la main pour répondre avant qu'une note salée ne s'affiche publiquement.
 
-Sur le terrain, ce dispositif produit les chiffres que nous connaissons : **+120 avis Google/mois en moyenne en restauration, +10 000 avis collectés, +100 entreprises accompagnées**, et le témoignage d'un commerce passé de la note moyenne à « +80 avis en moins de 20 jours ». Le taux de conversion scan → action tourne autour de 50 % : difficile à atteindre avec un simple lien envoyé par SMS.
+Sur le terrain, ce dispositif produit les chiffres que nous connaissons : **+120 avis Google/mois en moyenne en restauration, des avis collectés selon l'éditeur, des commerces de tailles variées**, et le témoignage d'un commerce passé de la note moyenne à « +80 avis en moins de 20 jours ». Le taux de conversion scan → action tourne autour de 50 % : difficile à atteindre avec un simple lien envoyé par SMS.
 
 ---
 
@@ -113,7 +114,7 @@ C'est la vraie ligne de fracture. Un avis Google rapporte une fois ; un client q
 - **Pas de carte de fidélité** : rien ne s'inscrit dans le portefeuille du client, rien ne s'affiche sur son écran de verrouillage.
 - **Pas de relances marketing** : les séquences email servent à obtenir l'avis, pas à ramener le client.
 
-Grow Lot livre tout ce parcours : roue 100 % gagnante et hub de 4 jeux, carte de fidélité Apple et Google Wallet actualisée à chaque passage, relances email, SMS et WhatsApp intégrées (Performance), base clients exploitables (prénom, email, historique de gains). Chaque partie jouée crée une donnée, chaque donnée alimente une relance, chaque relance ramène un client — qui, satisfait, laisse un avis. **L'avis n'est plus une action isolée, c'est un maillon de la fidélisation.**
+Grow Lot livre tout ce parcours : roue 100 % gagnante et hub de 4 jeux, carte de fidélité Apple et Google Wallet actualisée à chaque passage, relances email intégrées (Performance), base clients exploitables (prénom, email, historique de gains). Chaque partie jouée crée une donnée, chaque donnée alimente une relance, chaque relance ramène un client — qui, satisfait, laisse un avis. **L'avis n'est plus une action isolée, c'est un maillon de la fidélisation.**
 
 ---
 
@@ -154,7 +155,7 @@ Grow Lot couvre l'essentiel pour les commerces : analyse IA des avis et réponse
 
 **Choisissez OpenAvis si** votre activité se joue à distance des clients (artisans itinérants, services en ligne) ou si vous voulez un outil mono-fonction, gratuit pour tester, 100 % dédié à la collecte d'avis Google à tarif public (29 € et 49 €/mois).
 
-**Choisissez Grow Lot si** vous êtes un commerce physique et que l'objectif n'est pas seulement d'avoir des avis, mais de faire revenir les clients qui les écrivent : roue de la fortune 100 % gagnante, carte de fidélité Wallet, canal de résolution interne, relances email/SMS/WhatsApp — dès **19 € HT/mois**, soit 10 € de moins que le Starter OpenAvis pour un périmètre bien plus large.
+**Choisissez Grow Lot si** vous êtes un commerce physique et que l'objectif n'est pas seulement d'avoir des avis, mais de faire revenir les clients qui les écrivent : roue de la fortune 100 % gagnante, carte de fidélité Wallet, canal de résolution interne, relances email — dès **19 € HT/mois**, soit 10 € de moins que le Starter OpenAvis pour un périmètre bien plus large.
 
 **En pratique :**
 - **OpenAvis** = un très bon outil d'acquisition d'avis, récent, transparent sur ses prix, pensé pour la collecte à distance.
@@ -162,9 +163,14 @@ Grow Lot couvre l'essentiel pour les commerces : analyse IA des avis et réponse
 
 </div>
 
+## Quand choisir OpenAvis plutôt que Grow Lot
+
+- votre priorité est la collecte d'avis Google à petit prix, dès 29 €/mois ;
+- vous voulez une offre gratuite limitée pour démarrer.
+
 <div class="cta-block">
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Créer un compte gratuit</a>
+ <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+ <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Créer un compte gratuit</a>
 </div>
 
 ---
@@ -172,33 +178,33 @@ Grow Lot couvre l'essentiel pour les commerces : analyse IA des avis et réponse
 ## Questions fréquentes
 
 <div class="faq-item">
-  <p class="faq-q">Quel est le prix d'OpenAvis ?</p>
-  <p class="faq-a">OpenAvis propose une offre gratuite limitée à 3 avis par mois, puis Starter à 29 €/mois (avis illimités, redirection Google + 1 autre plateforme) et Pro à 49 €/mois (widget site, suivi des avis négatifs, signalements Google/Trustpilot/Tripadvisor, garantie 10 avis en 30 jours ou remboursé). Une prestation Boost+ à 250 € en une fois s'ajoute pour la mise en service complète. Grow Lot démarre à 19 € HT/mois en Essentiel et 59 € HT/mois en Performance.</p>
+ <p class="faq-q">Quel est le prix d'OpenAvis ?</p>
+ <p class="faq-a">OpenAvis propose une offre gratuite limitée à 3 avis par mois, puis Starter à 29 €/mois (avis illimités, redirection Google + 1 autre plateforme) et Pro à 49 €/mois (widget site, suivi des avis négatifs, signalements Google/Trustpilot/Tripadvisor, garantie 10 avis en 30 jours ou remboursé). Une prestation Boost+ à 250 € en une fois s'ajoute pour la mise en service complète. Grow Lot démarre à 19 € HT/mois en Essentiel et 59 € HT/mois en Performance.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">OpenAvis propose-t-il une offre gratuite ?</p>
-  <p class="faq-a">Oui. Le plan Gratuit d'OpenAvis inclut une page de collecte personnalisée, un QR code téléchargeable, jusqu'à 3 avis par mois et la redirection Google, sans carte bancaire. Il sert surtout à tester le concept : au-delà de 3 avis/mois, il faut passer en Starter à 29 €/mois. Grow Lot n'a pas de palier gratuit mais son offre Essentiel à 19 € HT/mois comprend la collecte illimitée, le panneau de comptoir et la carte de fidélité Wallet.</p>
+ <p class="faq-q">OpenAvis propose-t-il une offre gratuite ?</p>
+ <p class="faq-a">Oui. Le plan Gratuit d'OpenAvis inclut une page de collecte personnalisée, un QR code téléchargeable, jusqu'à 3 avis par mois et la redirection Google, sans carte bancaire. Il sert surtout à tester le concept : au-delà de 3 avis/mois, il faut passer en Starter à 29 €/mois. Grow Lot n'a pas de palier gratuit mais son offre Essentiel à 19 € HT/mois comprend la collecte illimitée, le panneau de comptoir et la carte de fidélité Wallet.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">OpenAvis fidélise-t-il les clients, comme Grow Lot ?</p>
-  <p class="faq-a">Non. OpenAvis est un outil 100 % centré sur les avis Google : il ne comporte ni roue de la fortune, ni jeu, ni carte de fidélité, ni relances marketing régulières. Grow Lot combine la collecte d'avis et la fidélisation : roue 100 % gagnante, hub de 4 jeux, carte Apple et Google Wallet, relances email, SMS et WhatsApp.</p>
+ <p class="faq-q">OpenAvis fidélise-t-il les clients, comme Grow Lot ?</p>
+ <p class="faq-a">Non. OpenAvis est un outil 100 % centré sur les avis Google : il ne comporte ni roue de la fortune, ni jeu, ni carte de fidélité, ni relances marketing régulières. Grow Lot combine la collecte d'avis et la fidélisation : roue 100 % gagnante, hub de 4 jeux, carte Apple et Google Wallet, relances email.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">OpenAvis filtre-t-il les avis négatifs ?</p>
-  <p class="faq-a">Oui : c'est son mécanisme central. Les notes 4-5 étoiles sont redirigées vers Google (ou Trustpilot/Tripadvisor selon le plan), les notes 1-3 étoiles restent privées et sont suivies en interne. Grow Lot applique la même protection de note via son filtre intelligent : les insatisfaits sont orientés vers un canal de résolution interne, où le commerce répond et résout avant publication.</p>
+ <p class="faq-q">Comment Grow Lot gère-t-il les avis Google ?</p>
+ <p class="faq-a">Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs. Le dépôt d'un avis reste libre et sans lien avec le gain du jeu.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">OpenAvis envoie-t-il des SMS et des emails automatiques ?</p>
-  <p class="faq-a">Oui. OpenAvis automatise les demandes d'avis par séquences email (jusqu'à 5 relances en Pro) et par SMS après la visite ou l'intervention. Grow Lot propose les relances dans son offre Performance (5 000 emails/mois + SMS et WhatsApp), intégrées à un parcours de fidélisation au comptoir plutôt qu'à un tunnel de collecte à distance.</p>
+ <p class="faq-q">OpenAvis envoie-t-il des SMS et des emails automatiques ?</p>
+ <p class="faq-a">Oui. OpenAvis automatise les demandes d'avis par séquences email (jusqu'à 5 relances en Pro) et par SMS après la visite ou l'intervention. Grow Lot propose les relances dans son offre Performance (5 000 emails/mois), intégrées à un parcours de fidélisation au comptoir plutôt qu'à un tunnel de collecte à distance.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Quel outil choisir pour un artisan qui se déplace ?</p>
-  <p class="faq-a">OpenAvis a un vrai argument pour les itinérants : un SMS envoyé à la fin de l'intervention, le client note en 30 secondes depuis son téléphone. Grow Lot est pensé pour le point de vente (comptoir, salle, caisse) : QR code sur panneau, roue de la fortune, fidélisation sur place. Un artisan avec peu de passage en boutique peut préférer OpenAvis ; un commerce physique qui reçoit ses clients a tout intérêt à animer la collecte sur place avec Grow Lot.</p>
+ <p class="faq-q">Quel outil choisir pour un artisan qui se déplace ?</p>
+ <p class="faq-a">OpenAvis a un vrai argument pour les itinérants : un SMS envoyé à la fin de l'intervention, le client note en 30 secondes depuis son téléphone. Grow Lot est pensé pour le point de vente (comptoir, salle, caisse) : QR code sur panneau, roue de la fortune, fidélisation sur place. Un artisan avec peu de passage en boutique peut préférer OpenAvis ; un commerce physique qui reçoit ses clients a tout intérêt à animer la collecte sur place avec Grow Lot.</p>
 </div>
 
 ## À lire aussi

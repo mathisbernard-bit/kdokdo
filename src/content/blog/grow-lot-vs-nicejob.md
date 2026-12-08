@@ -13,21 +13,23 @@ faq:
     answer: "Non. NiceJob repose sur l'automatisation SMS/email (drip campaigns) pour collecter les avis. Il n'y a aucun élément de gamification (roue, jeu, récompenses). Grow Lot intègre la gamification comme cœur de sa solution : roue 100 % gagnante, mini-jeux, badges."
   - question: "NiceJob inclut-il des supports physiques (QR codes, chevalets) ?"
     answer: "Non. NiceJob est une plateforme 100 % digitale : elle fonctionne via SMS et email automatisés. Il n'y a pas de QR codes physiques ou flyers fournis. Grow Lot inclut un panneau de comptoir personnalisé avec QR code dynamique dans chaque offre, et 500 flyers avec l'offre Performance."
-  - question: "NiceJob filtre-t-il les avis négatifs ?"
-    answer: "Partiellement. NiceJob propose un système de feedback interne conforme aux règles Google : le client donne d'abord une note, et s'il est insatisfait, il est redirigé vers un formulaire privé. Grow Lot applique un filtre similaire en redirigeant les avis 1-3 étoiles vers un canal de résolution privé."
+  - question: "Comment Grow Lot gère-t-il les avis Google ?"
+    answer: "Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs. Le dépôt d'un avis reste libre et sans lien avec le gain du jeu."
   - question: "NiceJob convient-il aux restaurants et commerces de proximité ?"
     answer: "NiceJob est pensé pour les services à domicile (plomberie, HVAC, paysagisme, nettoyage) où la relation se fait par SMS après une intervention. Pour les restaurants et commerces de proximité où le client est présent physiquement, la gamification de Grow Lot (QR code + roue sur place) est plus adaptée."
   - question: "Peut-on utiliser NiceJob et Grow Lot ensemble ?"
     answer: "Techniquement oui, mais c'est peu pertinent. NiceJob excelle pour les follow-ups automatisés après une prestation à domicile, tandis que Grow Lot capte l'avis au moment du passage en boutique. Pour un commerce physique, Grow Lot seul couvre tout le parcours : collecte sur place + relance marketing."
   - question: "NiceJob propose-t-il un CRM et du marketing par email ?"
-    answer: "NiceJob se concentre sur la collecte d'avis et les parrainages, sans véritable CRM ni email marketing intégré. Grow Lot inclut un CRM complet avec segmentation clients, email marketing, SMS marketing et automatisations (anniversaires, relances)."
+    answer: "NiceJob se concentre sur la collecte d'avis et les parrainages, sans véritable CRM ni email marketing intégré. Grow Lot inclut un CRM complet avec segmentation clients, email marketing et automatisations (anniversaires, relances)."
 ---
+
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous hésitez entre **Grow Lot** et **NiceJob** pour booster vos avis Google et fidéliser vos clients ? Ces deux outils visent le même objectif — obtenir plus d'avis positifs et gagner en visibilité locale — mais ils l'abordent de manière radicalement différente.
 
 **NiceJob** est une plateforme de **reputation marketing automatisée** pensée pour les services à domicile nord-américains. Elle envoie des SMS et emails automatiques après chaque intervention pour collecter des avis, puis transforme ces avis en contenu social.
 
-**Grow Lot** est un outil de **gamification + fidélisation** conçu pour les commerces et restaurants français. Elle combine une roue de la fortune physique (QR code en boutique), un filtre anti-avis négatifs, un CRM et du marketing par email/SMS dans un seul produit.
+**Grow Lot** est un outil de **gamification + fidélisation** conçu pour les commerces et restaurants français. Elle combine une roue de la fortune physique (QR code en boutique), une collecte et gestion des avis Google, un CRM et du marketing par email/SMS dans un seul produit.
 
 Voici le comparatif complet.
 
@@ -56,7 +58,7 @@ Voici le comparatif complet.
 | QR codes dynamiques en boutique | ✅ | ❌ (SMS/email uniquement) |
 | Collecte d'avis post-intervention (SMS) | ✅ | ✅ Cœur de métier |
 | Drip campaigns SMS + email | ✅ Basique | ✅ Avancé (multi-étapes) |
-| Filtre anti-avis négatifs (1-3⭐) | ✅ Redirigés vers privé | ✅ Feedback interne conforme |
+| Collecte et gestion des avis Google (1-3⭐) | ✅ Redirigés vers privé | ✅ Feedback interne conforme |
 | Collecte multi-plateformes | ✅ (Google, Trustpilot, TripAdvisor) | ✅ (Google, Facebook, etc.) |
 | **GAMIFICATION & ENGAGEMENT** | | |
 | Roue 100 % gagnante | ✅ | ❌ |
@@ -103,9 +105,9 @@ Cette approche est redoutable pour les **services à domicile** (plomberie, chau
 
 ### Grow Lot : la gamification sur place
 
-Grow Lot prend le contre-pied : elle capte l'avis **au moment où le client est dans votre établissement**. Le client scanne le QR code du panneau de comptoir, tourne une roue de la fortune 100 % gagnante, gagne une récompense, puis est invité à laisser un avis Google.
+Grow Lot prend le contre-pied : elle capte l'avis **au moment où le client est dans votre établissement**. Le client scanne le QR code du panneau de comptoir, tourne 4 jeux (roue, quiz, Candy Pop, Tic Tac Toe), dont une roue 100 % gagnante, gagne une récompense, puis est invité à laisser un avis Google.
 
-La réciprocité est immédiate : « tu me laisses un avis, je te donne une récompense ». Le taux scan → avis est d'environ 50 % selon Grow Lot.
+La logique de fidélisation est immédiate : « tu me laisses un avis, je te donne une récompense ». Le taux scan → avis est d'environ 50 % selon Grow Lot.
 
 Cette approche est idéale pour les **restaurants, commerces de proximité, salons de coiffure** où le client est physiquement présent et réceptif à une expérience ludique.
 
@@ -121,9 +123,9 @@ Cette approche est idéale pour les **restaurants, commerces de proximité, salo
 
 ---
 
-## 2. Filtre anti-avis négatifs : protection de réputation
+## 2. Collecte et gestion des avis Google : protection de réputation
 
-Les deux outils proposent une forme de filtrage, mais l'approche diffère.
+Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
 
 ### NiceJob
 
@@ -133,7 +135,6 @@ Ce système est légal car il ne bloque pas l'accès à Google : le client insat
 
 ### Grow Lot
 
-Grow Lot applique un filtre similaire : les avis 1-3 ⭐ sont redirigés vers un canal de résolution privé, tandis que les 4-5 ⭐ vont sur Google. Grow Lot inclut en plus un **audit stratégique** pour analyser les causes d'insatisfaction et proposer un plan d'action.
 
 ### Verdict
 
@@ -153,7 +154,7 @@ La gamification est au **cœur** de Grow Lot :
 
 - **Roue de la fortune 100 % gagnante** : chaque client gagne une récompense (boisson offerte, remise, cadeau)
 - **Mini-jeux et badges** : le client peut accumuler des points et des badges de fidélité
-- **Surprise et réciprocité** : le geste ludique crée un lien émotionnel avec la marque
+- **Surprise et logique de fidélisation** : le geste ludique crée un lien émotionnel avec la marque
 
 L'expérience Grow Lot est conçue pour **marquer le client** : il ne fait pas que laisser un avis, il vit une interaction positive avec votre marque. C'est ce souvenir qui le fera revenir.
 
@@ -269,7 +270,7 @@ NiceJob gagne sur les intégrations pour les services qui utilisent déjà un CR
 ### Grow Lot
 
 - **Essentiel** : 19 € HT/mois (29 € sans engagement) — 4 jeux réunis dans un hub, participations illimitées, 2 actions au choix, carte de fidélité Apple et Google Wallet, base clients exportable, panneau de comptoir inclus
-- **Performance** : 59 € HT/mois (79 € sans engagement) — actions illimitées, fiche Google connectée et réponses aux avis, 5 000 emails/mois + SMS et WhatsApp, analyse IA des avis, audit de visibilité IA
+- **Performance** : 59 € HT/mois (79 € sans engagement) — actions illimitées, fiche Google connectée et réponses aux avis, 5 000 emails/mois, analyse IA des avis, audit de visibilité IA
 - **Réseau** : sur devis, dès 3 établissements — supports physiques inclus pour chaque site
 - **Démonstration** : gratuite sur demande
 - Sans engagement possible
@@ -307,7 +308,7 @@ NiceJob gagne sur les intégrations pour les services qui utilisent déjà un CR
 ✓ Vous voulez **capturer l'avis sur place** au moment de l'expérience
 ✓ Vous cherchez une **gamification** qui marque le client
 ✓ Vous avez besoin d'un **CRM + email marketing** intégré pour fidéliser
-✓ Vous voulez **protéger votre note Google** (filtre anti-avis négatifs)
+✓ Vous voulez **protéger votre note Google** (collecte et gestion des avis Google)
 ✓ Vous êtes en **France** et voulez un support en français
 ✓ Vous voulez **tout inclus dès 19 € HT/mois** sans surprise
 
@@ -380,3 +381,9 @@ R: NiceJob. L'automatisation SMS post-intervention est idéale pour les services
 ---
 
 *Cet article a été publié le 3 octobre 2026. Les tarifs et fonctionnalités sont à jour pour cette date. Les prix mentionnés sont indicatifs et peuvent varier.*
+
+## Quand choisir NiceJob plutôt que Grow Lot
+
+- vous êtes un professionnel du service à domicile (artisan, rénovation, nettoyage) ;
+- vous cherchez un outil centré sur les avis et le bouche-à-oreille, dès 75 $/mois.
+

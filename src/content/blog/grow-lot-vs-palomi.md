@@ -19,6 +19,8 @@ faq:
     answer: "Au 31 octobre 2026, la page tarifaire officielle de Palomi affiche une formule gratuite jusqu'à 75 membres, Pro à 29 € HT/mois jusqu'à 500 membres et Business à 59 € HT/mois avec membres illimités. Les prix et limites peuvent évoluer."
 ---
 
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
+
 Choisir un programme de fidélité pour un commerce de proximité ne se résume plus à comparer une carte papier et une application. Les clients attendent un parcours simple sur leur téléphone, tandis que les commerçants cherchent à faire revenir leur clientèle sans ajouter une tâche quotidienne à l'équipe.
 
 **Grow Lot** et **Palomi** proposent tous deux des cartes numériques compatibles avec Apple Wallet et Google Wallet, des QR codes et des mécaniques de jeu. La différence se joue surtout dans le périmètre du produit : Palomi met en avant un programme de fidélité facile à démarrer, avec un plan gratuit, tandis que Grow Lot réunit fidélisation gamifiée, opérations autour des avis Google et outils de marketing client.
@@ -42,7 +44,6 @@ Ce comparatif s'appuie sur les pages publiques des deux éditeurs consultées le
 | QR code sans application client | ✅ | ✅ |
 | Points ou tampons | Programme et récompenses | ✅ Points ou tampons |
 | Roue / jeu de récompenses | ✅ Gamification en point de vente | ✅ Roue des récompenses |
-| Collecte et gestion des avis Google | ✅ Fonctionnalités dédiées | ✅ Module d'avis Google annoncé |
 | Email marketing | ✅ Selon l'offre | ✅ Emails annoncés illimités |
 | SMS | ✅ Selon l'offre | 100 SMS offerts en Pro, 300 en Business selon la page tarifs |
 | Notifications push | À confirmer selon le plan | ✅ Illimitées selon la page tarifs |
@@ -83,7 +84,7 @@ Palomi affiche un module de booster d'avis Google et des SMS automatiques post-v
 
 Point important pour les deux solutions : Google interdit les avis rémunérés ou incités et les pratiques consistant à solliciter sélectivement des avis positifs. Une récompense doit être associée à la participation à une animation ou à un programme de fidélité, jamais conditionnée à la publication d'un avis, à sa note ou à son contenu. Laissez chaque client libre de déposer un avis, quel que soit son retour.
 
-Pour comparer les outils, vérifiez précisément : le moment où l'avis est demandé, le texte affiché, les éventuels filtres, et la façon dont les commentaires privés sont distingués des avis publics. La conformité du dispositif est aussi importante que son potentiel de collecte.
+Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
 
 ## 5. Automatisations et canaux de communication
 
@@ -116,6 +117,11 @@ Avant de signer, faites tester les deux parcours par une personne de votre équi
 </div>
 
 <a class="cta-button" href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" rel="nofollow sponsored" target="_blank">Découvrir Grow Lot</a>
+
+## Quand choisir Palomi plutôt que Grow Lot
+
+- vous voulez tester une carte numérique avec une offre gratuite ;
+- vous cherchez une carte de fidélité simple, sans collecte d'avis.
 
 ## Questions fréquentes
 

@@ -1,4 +1,4 @@
-# kdokdo.com — comparatifs indépendants d'outils de fidélisation et d'avis Google
+# kdokdo.com — comparatifs édités par l'équipe Grow Lot d'outils de fidélisation et d'avis Google
 # Tous les robots sont les bienvenus, y compris les crawlers des moteurs IA
 User-agent: *
 Allow: /

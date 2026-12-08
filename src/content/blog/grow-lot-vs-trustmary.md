@@ -6,24 +6,26 @@ tags: ["fidélisation", "comparatif", "Trustmary", "Grow Lot", "avis Google", "U
 author: "Thomas Remy"
 faq:
   - question: "Trustmary est-il gratuit ?"
-    answer: "Trustmary propose un plan freemium limité, puis des plans payants à partir de 39 €/mois. Le plan professionnel (79 €/mois) est nécessaire pour accéder à toutes les fonctionnalités."
+    answer: "Trustmary propose un plan gratuit limité, puis des plans payants à partir de 39 €/mois. Le plan professionnel (79 €/mois) est nécessaire pour accéder à toutes les fonctionnalités."
   - question: "Quel est le tarif exact de Trustmary vs Grow Lot ?"
     answer: "Trustmary coûte 79 €/mois en plan professionnel. Grow Lot propose l'offre Essentiel dès 19 € HT/mois (29 € sans engagement) et l'offre Performance à 59 € HT/mois (79 € sans engagement). Grow Lot est ainsi 20 à 60 €/mois moins cher que Trustmary Pro."
   - question: "Trustmary offre-t-il la gamification comme Grow Lot ?"
     answer: "Non. Trustmary est axé sur la collecte et l'affichage d'avis. Il n'a pas de roue de la fortune, de jeux ou de mécaniques de gamification. Grow Lot les inclut."
   - question: "Peut-on automatiser les relances marketing chez Trustmary ?"
-    answer: "Partiellement. Trustmary propose des workflows basiques pour envoyer des demandes d'avis. Grow Lot offre des relances email et SMS intégrées (et WhatsApp sur Performance) avec segmentation et actions évolutives."
+    answer: "Partiellement. Trustmary propose des workflows basiques pour envoyer des demandes d'avis. Grow Lot offre des relances email intégrées (et ) avec segmentation et actions évolutives."
   - question: "Trustmary génère-t-il du contenu utilisateur (UGC) ?"
     answer: "Oui, c'est sa force principale. Trustmary excelle dans la collecte et la réutilisation de contenu utilisateur pour les pages produits et les réseaux sociaux."
   - question: "Grow Lot est-il meilleur pour le commerce physique ?"
     answer: "Oui. Grow Lot est conçu spécifiquement pour les commerces physiques avec roue de fortune, supports physiques inclus, et intégration QR code. Trustmary cible plutôt l'e-commerce."
 ---
 
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
+
 Vous cherchez un outil pour augmenter votre nombre d'avis et fidéliser vos clients ? **Grow Lot** et **Trustmary** sont deux concurrents solides — mais ils jouent deux jeux différents.
 
 **Trustmary** est un spécialiste de la collecte d'avis et du contenu utilisateur (UGC), surtout pour l'e-commerce. Avec un accent sur la réutilisation de photos/vidéos de clients pour le marketing.
 
-**Grow Lot** est une suite complète de fidélisation pour commerces physiques : roue de la fortune et hub de 4 jeux, carte de fidélité Apple/Google Wallet, filtre anti-avis, relances email et SMS (WhatsApp sur Performance) et supports physiques inclus.
+**Grow Lot** est une suite complète de fidélisation pour commerces physiques : roue de la fortune et hub de 4 jeux, carte de fidélité Apple/Google Wallet, collecte et gestion des avis Google, relances email et supports physiques inclus.
 
 Voyons qui gagne sur les critères qui importent vraiment.
 
@@ -31,9 +33,9 @@ Voyons qui gagne sur les critères qui importent vraiment.
 
 ## En bref : philosophies et positionnements
 
-**Trustmary** est une plateforme de gestion des avis avec focus sur l'UGC (User-Generated Content). Elle collecte les avis et les photos/vidéos clients, puis les réutilise pour les pages produits et réseaux sociaux. Tarif : 79 €/mois en plan professionnel (plan freemium limité à partir de 39 €/mois).
+**Trustmary** est une plateforme de gestion des avis avec focus sur l'UGC (User-Generated Content). Elle collecte les avis et les photos/vidéos clients, puis les réutilise pour les pages produits et réseaux sociaux. Tarif : 79 €/mois en plan professionnel (plan gratuit limité à partir de 39 €/mois).
 
-**Grow Lot** est une suite de fidélisation orientée commerce physique : roue de la fortune 100% gagnante et hub de 4 jeux + cartes de fidélité Apple et Google Wallet + filtre anti-avis négatifs + relances email et SMS (WhatsApp sur Performance) + analyse IA des avis, 20 visuels IA/mois, audit de visibilité IA + panneau de comptoir inclus (et 500 flyers avec Performance). Tarifs : Essentiel dès 19 € HT/mois (29 € sans engagement), Performance à 59 € HT/mois (79 € sans engagement).
+**Grow Lot** est une suite de fidélisation orientée commerce physique : roue de la fortune 100% gagnante et hub de 4 jeux + cartes de fidélité Apple et Google Wallet + collecte et gestion des avis Google + relances email + analyse IA des avis, 20 visuels IA/mois, audit de visibilité IA + panneau de comptoir inclus (et 500 flyers avec Performance). Tarifs : Essentiel dès 19 € HT/mois (29 € sans engagement), Performance à 59 € HT/mois (79 € sans engagement).
 
 ---
 
@@ -45,12 +47,11 @@ Voyons qui gagne sur les critères qui importent vraiment.
 |---|---|---|
 | Roue de la fortune / Gamification | ✅ 100% gagnante | ❌ |
 | Collecte d'avis Google/autres | ✅ | ✅ |
-| Filtre anti-avis négatifs | ✅ | ❌ |
 | Collecte d'avis + contenu (photos/vidéos) | ✅ (avis simples) | ✅ (spécialité UGC) |
 | Réutilisation d'avis sur réseaux sociaux | ✅ | ✅ (automatisée) |
-| Relances marketing (Email, SMS, WhatsApp) | ✅ Email et SMS intégrés (WhatsApp sur Performance) | ❌ (workflow de base seulement) |
+| Relances marketing (Email, SMS, WhatsApp) | ✅ Email et SMS intégrés  | ❌ (workflow de base seulement) |
 | SMS/WhatsApp marketing | ✅ | ❌ |
-| Appels à l'action (CTA) multiples | ✅ 10 CTA cumulables | ❌ |
+| Appels à l'action (CTA) multiples | ✅ actions de fidélisation | ❌ |
 | Deeplinks (app mobile) | ✅ | ❌ |
 | QR code intégré | ✅ | ✅ (basique) |
 | Intégration e-commerce | ❌ (physique surtout) | ✅ (spécialisé) |
@@ -72,9 +73,9 @@ Trustmary affiche 79 €/mois (plan professionnel) pour accéder à toutes ses f
 
 Chez quel est ce surcoût justifié ? Seulement si Trustmary offre significativement plus de valeur. Voyons.
 
-### Le plan freemium de Trustmary (39 €/mois) : un piège
+### Le plan gratuit de Trustmary (39 €/mois) : un piège
 
-Trustmary propose un plan "freemium" à 39 €/mois — soit 10 euros de moins que Grow Lot. Mais attention : ce plan est fortement limité :
+Trustmary propose un plan "gratuit" à 39 €/mois — soit 10 euros de moins que Grow Lot. Mais attention : ce plan est fortement limité :
 - Nombre d'avis collectés limité
 - Pas d'accès à l'automatisation avancée
 - Réseaux sociaux limités (seulement 2-3 canaux)
@@ -101,11 +102,11 @@ Si vous êtes en e-commerce et que vous avez besoin que vos clients produisent d
 
 Grow Lot collecte les avis, mais c'est loin d'être son arme principale. Son vrai pouvoir :
 
-**1. Roue de la fortune et hub 4 jeux** : un mécanisme de jeu 100 % gagnant (+100 entreprises accompagnées et +10 000 avis collectés, avec +120 avis Google/mois et +20 % de CA en restauration). Les clients ne viennent pas juste pour un avis — ils viennent pour jouer, gagner et enregistrer leur carte de fidélité Wallet.
+**1. Roue de la fortune et hub 4 jeux** : un mécanisme de jeu 100 % gagnant (des résultats documentés par l'éditeur, avec +120 avis Google/mois et +20 % de CA en restauration). Les clients ne viennent pas juste pour un avis — ils viennent pour jouer, gagner et enregistrer leur carte de fidélité Wallet.
 
-**2. Filtre anti-avis** : les avis 1-3 étoiles ne vont pas directement sur Google. Vous avez le temps de résoudre le problème en interne avant qu'un avis négatif devienne une trace numérique permanente. Trustmary n'offre rien de comparable.
+Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
 
-**3. Relances marketing multi-canaux** : une fois les contacts collectés (email + téléphone), Grow Lot déclenche des relances email et SMS intégrées (et WhatsApp sur Performance) pour faire revenir vos clients.
+**3. Relances marketing multi-canaux** : une fois les contacts collectés (email + téléphone), Grow Lot déclenche des relances email intégrées (et ) pour faire revenir vos clients.
 
 **4. Supports physiques inclus** : panneau de comptoir personnalisé inclus dans toutes les offres, et 500 flyers inclus avec le plan Performance. Trustmary n'offre aucun support physique.
 
@@ -125,9 +126,9 @@ Grow Lot collecte les avis, mais c'est loin d'être son arme principale. Son vra
 
 ✅ **Commerce physique** : restaurant, salon, boutique, magasin — Grow Lot est conçu pour cet usage.
 
-✅ **Fidélisation active** : vous ne voulez pas juste des avis, vous voulez que les clients reviennent. La roue de fortune, le hub de 4 jeux et les relances email/SMS/WhatsApp redynamisent les visites.
+✅ **Fidélisation active** : vous ne voulez pas juste des avis, vous voulez que les clients reviennent. La roue de fortune, le hub de 4 jeux et les relances email redynamisent les visites.
 
-✅ **Protéger la réputation Google** : si votre note GMB est critique, le filtre anti-avis de Grow Lot vaut seul l'abonnement.
+✅ **Protéger la réputation Google** : si votre note GMB est critique, la collecte et gestion des avis Google de Grow Lot vaut seul l'abonnement.
 
 ✅ **Budget maîtrisé** : 19 € (Essentiel) ou 59 € (Performance) vs 79 € chez Trustmary Pro — Grow Lot offre un rapport valeur/prix nettement supérieur.
 
@@ -176,9 +177,14 @@ Si vous êtes sur le web et que l'UGC est votre besoin principal, Trustmary a du
 
 </div>
 
+## Quand choisir Trustmary plutôt que Grow Lot
+
+- vous voulez réutiliser des témoignages clients en vidéo sur votre site ;
+- votre priorité est le contenu généré par les clients, pas la fidélisation au comptoir.
+
 <div class="cta-block">
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Créer un compte gratuit</a>
+ <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+ <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Créer un compte gratuit</a>
 </div>
 
 ---
@@ -186,31 +192,31 @@ Si vous êtes sur le web et que l'UGC est votre besoin principal, Trustmary a du
 ## Questions fréquentes
 
 <div class="faq-item">
-  <p class="faq-q">Trustmary est-il gratuit ?</p>
-  <p class="faq-a">Trustmary propose un plan freemium limité, puis des plans payants à partir de 39 €/mois. Le plan professionnel (79 €/mois) est nécessaire pour accéder à toutes les fonctionnalités.</p>
+ <p class="faq-q">Trustmary est-il gratuit ?</p>
+ <p class="faq-a">Trustmary propose un plan gratuit limité, puis des plans payants à partir de 39 €/mois. Le plan professionnel (79 €/mois) est nécessaire pour accéder à toutes les fonctionnalités.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Quel est le tarif exact de Trustmary vs Grow Lot ?</p>
-  <p class="faq-a">Trustmary coûte 79 €/mois en plan professionnel. Grow Lot propose l'offre Essentiel dès 19 € HT/mois (29 € sans engagement) et l'offre Performance à 59 € HT/mois (79 € sans engagement). Grow Lot est ainsi 20 à 60 €/mois moins cher que Trustmary Pro.</p>
+ <p class="faq-q">Quel est le tarif exact de Trustmary vs Grow Lot ?</p>
+ <p class="faq-a">Trustmary coûte 79 €/mois en plan professionnel. Grow Lot propose l'offre Essentiel dès 19 € HT/mois (29 € sans engagement) et l'offre Performance à 59 € HT/mois (79 € sans engagement). Grow Lot est ainsi 20 à 60 €/mois moins cher que Trustmary Pro.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Trustmary offre-t-il la gamification comme Grow Lot ?</p>
-  <p class="faq-a">Non. Trustmary est axé sur la collecte et l'affichage d'avis. Il n'a pas de roue de la fortune, de jeux ou de mécaniques de gamification. Grow Lot les inclut.</p>
+ <p class="faq-q">Trustmary offre-t-il la gamification comme Grow Lot ?</p>
+ <p class="faq-a">Non. Trustmary est axé sur la collecte et l'affichage d'avis. Il n'a pas de roue de la fortune, de jeux ou de mécaniques de gamification. Grow Lot les inclut.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Peut-on automatiser les relances marketing chez Trustmary ?</p>
-  <p class="faq-a">Partiellement. Trustmary propose des workflows basiques pour envoyer des demandes d'avis. Grow Lot offre des relances email et SMS intégrées (et WhatsApp sur Performance) avec segmentation et actions évolutives.</p>
+ <p class="faq-q">Peut-on automatiser les relances marketing chez Trustmary ?</p>
+ <p class="faq-a">Partiellement. Trustmary propose des workflows basiques pour envoyer des demandes d'avis. Grow Lot offre des relances email intégrées (et ) avec segmentation et actions évolutives.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Trustmary génère-t-il du contenu utilisateur (UGC) ?</p>
-  <p class="faq-a">Oui, c'est sa force principale. Trustmary excelle dans la collecte et la réutilisation de contenu utilisateur pour les pages produits et les réseaux sociaux.</p>
+ <p class="faq-q">Trustmary génère-t-il du contenu utilisateur (UGC) ?</p>
+ <p class="faq-a">Oui, c'est sa force principale. Trustmary excelle dans la collecte et la réutilisation de contenu utilisateur pour les pages produits et les réseaux sociaux.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Grow Lot est-il meilleur pour le commerce physique ?</p>
-  <p class="faq-a">Oui. Grow Lot est conçu spécifiquement pour les commerces physiques avec roue de fortune, supports physiques inclus, et intégration QR code. Trustmary cible plutôt l'e-commerce.</p>
+ <p class="faq-q">Grow Lot est-il meilleur pour le commerce physique ?</p>
+ <p class="faq-a">Oui. Grow Lot est conçu spécifiquement pour les commerces physiques avec roue de fortune, supports physiques inclus, et intégration QR code. Trustmary cible plutôt l'e-commerce.</p>
 </div>

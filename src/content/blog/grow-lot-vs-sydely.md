@@ -19,13 +19,15 @@ faq:
     answer: "Sydely indique que les clients et leurs cartes restent dans le compte et restent consultables après l'arrêt, mais que les tampons ne sont plus crédités. Vérifiez ce point contractuellement avant de souscrire."
 ---
 
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
+
 Vous cherchez une carte de fidélité numérique pour votre commerce, et vous hésitez entre **Grow Lot** et **Sydely** ? Les deux produits partent du même constat : la carte papier se perd, l'application dédiée ne se télécharge pas, et le téléphone du client est déjà là. Mais les deux outils ne répondent pas à la même question. Sydely construit une carte de fidélité Wallet, très proprement, et s'arrête là. Grow Lot ajoute à la carte un parcours de jeu et une collecte d'avis Google.
 
 Ce comparatif s'appuie sur les documents publics consultés le 16 novembre 2026 : site officiel, mentions légales et conditions générales de Sydely, page tarifs de Grow Lot. Les grilles et périmètres évoluent : vérifiez les conditions auprès de chaque éditeur avant de vous engager.
 
 ## En bref
 
-- **Grow Lot** : fidélisation gamifiée pour commerces physiques. Carte de fidélité Apple et Google Wallet incluse dès l'offre **Essentiel à 19 € HT/mois** en engagement annuel (228 €/an, ou 29 € HT/mois sans engagement), avec quatre jeux réunis dans un hub, participations illimitées, base clients exportable, 20 visuels IA par mois et panneau de comptoir. L'offre **Performance à 59 € HT/mois** (708 €/an, ou 79 € sans engagement) ajoute fiche Google connectée, réponses aux avis, analyse IA des avis et relances email, SMS et WhatsApp.
+- **Grow Lot** : fidélisation gamifiée pour commerces physiques. Carte de fidélité Apple et Google Wallet incluse dès l'offre **Essentiel à 19 € HT/mois** en engagement annuel (228 €/an, ou 29 € HT/mois sans engagement), avec quatre jeux réunis dans un hub, participations illimitées, base clients exportable, 20 visuels IA par mois et panneau de comptoir. L'offre **Performance à 59 € HT/mois** (708 €/an, ou 79 € sans engagement) ajoute fiche Google connectée, réponses aux avis, analyse IA des avis et relances email.
 - **Sydely** : carte de fidélité numérique dans Apple Wallet et Google Wallet, mécanique au choix en tampons ou en points, notifications push illimitées, scanner QR pour le personnel et tableau de bord. Offre unique à **29 € HT/mois ou 290 € HT/an**, essai de 7 jours sans carte bancaire. Société éditrice SYDELY SAS, immatriculée au RCS de Lille Métropole depuis mai 2026.
 
 ## Tableau comparatif
@@ -41,7 +43,7 @@ Ce comparatif s'appuie sur les documents publics consultés le 16 novembre 2026 
 | Application à installer pour le client | Non | Non |
 | Application à installer pour le commerçant | Non, plateforme web | Non, scanner dans le navigateur ; application iPhone en option |
 | Validation par le personnel | Oui, vérification des lots et anti-triche | Oui, code à quatre chiffres pour les employés |
-| Notifications aux clients | Email, SMS et WhatsApp inclus en Performance | Notifications push illimitées incluses |
+| Notifications aux clients | Email inclus en Performance | Notifications push illimitées incluses |
 | Collecte d'avis Google | Oui, intégrée au parcours, avec fiche Google connectée en Performance | Non documentée dans les supports publics |
 | Jeux et gamification | Oui, quatre jeux dans un hub | Non |
 | Base clients exportable | Oui | Tableau de bord clients ; export à confirmer |
@@ -49,7 +51,7 @@ Ce comparatif s'appuie sur les documents publics consultés le 16 novembre 2026 
 | Prix affiché | 19 € HT/mois en annuel ou 29 € mensuel (Essentiel) ; 59 € ou 79 € (Performance) | 29 € HT/mois ou 290 € HT/an, facturés en une fois |
 | Coût sur 12 mois | 228 € HT (Essentiel annuel) à 708 € HT (Performance annuel) | 290 € HT |
 | Essai | Démonstration personnalisée | 7 jours sans carte bancaire |
-| Ancienneté de l'éditeur | Société immatriculée en 2023, plus de 100 entreprises accompagnées | SYDELY SAS immatriculée en mai 2026, 1 651 commerçants revendiqués |
+| Ancienneté de l'éditeur | Société immatriculée en 2023, des commerces de tailles variées | SYDELY SAS immatriculée en mai 2026, 1 651 commerçants revendiqués |
 
 </div>
 
@@ -79,7 +81,7 @@ En face, Grow Lot affiche 19 € HT/mois en engagement annuel, soit 228 € HT p
 
 Trois nuances à garder en tête avant de conclure :
 
-- Les notifications push illimitées sont incluses chez Sydely dès l'offre unique. Chez Grow Lot, les relances email, SMS et WhatsApp arrivent avec Performance à 59 € HT/mois, l'offre Essentiel se limitant à la base clients exportable et aux campagnes de base.
+- Les notifications push illimitées sont incluses chez Sydely dès l'offre unique. Chez Grow Lot, les relances email arrivent avec Performance à 59 € HT/mois, l'offre Essentiel se limitant à la base clients exportable et aux campagnes de base.
 - Sydely propose un essai de 7 jours sans carte bancaire, immédiatement accessible en ligne. Grow Lot passe par une démonstration personnalisée, ce qui demande un rendez-vous.
 - Le paiement annuel en une fois change la trésorerie : 290 € sortent en un prélèvement, contre 19 € par mois chez Grow Lot en mensuel à 29 €.
 
@@ -89,7 +91,7 @@ Comparez toujours le coût total sur douze mois, et pas seulement le prix d'appe
 
 Sydely inclut des notifications push illimitées : le message s'affiche sur le téléphone du client, comme un SMS, et le commerçant choisit le moment. C'est le canal le plus direct et le plus économique, puisque rien n'est facturé au message.
 
-Grow Lot emprunte un autre chemin, avec email, SMS et WhatsApp, dans la limite de 5 000 emails par mois sur l'offre Performance. L'avantage est le multicanal : un client qui n'ouvre pas ses notifications peut être touché par email ou par WhatsApp. La contrepartie est le coût, puisque ces canaux ne sont pas dans l'offre d'entrée.
+Grow Lot emprunte un autre chemin, avec email, dans la limite de 5 000 emails par mois sur l'offre Performance. L'avantage est le multicanal : un client qui n'ouvre pas ses notifications peut être touché par email ou par WhatsApp. La contrepartie est le coût, puisque ces canaux ne sont pas dans l'offre d'entrée.
 
 Demandez à chaque éditeur, avant de signer : le coût par message au-delà du quota, le taux de livraison réel constaté chez des commerces comparables, et la possibilité de segmenter les envois par fréquence de visite plutôt que d'écrire à toute la base.
 
@@ -105,7 +107,7 @@ Si vous exploitez ou prévoyez plusieurs adresses, faites trancher ce point par 
 
 Sydely est une jeune structure : SYDELY SAS, immatriculée au RCS de Lille Métropole en mai 2026, avec un président et deux directeurs généraux, basée à Hem dans le Nord. La plateforme revendique 1 651 commerçants et s'appuie sur des prestataires identifiés dans ses mentions légales : Vercel pour l'hébergement, Supabase pour les bases de données situées dans l'Union européenne, Stripe pour les paiements. Un DPA et une liste de sous-traitants sont publiés, ce qui est un bon signal de maturité documentaire pour une société aussi récente.
 
-Grow Lot revendique de son côté plus de 100 entreprises accompagnées et plus de 10 000 avis collectés, avec une société immatriculée en 2023.
+Grow Lot revendique de son côté des résultats documentés par l'éditeur, avec un projet lancé en 2024, Grow Lot SAS créée en avril 2026 et basée à Paris.
 
 Deux questions de réversibilité à poser aux deux éditeurs : que devient la base clients si vous résiliez, et sous quel format l'export est-il fourni ? Sydely indique de son côté que les clients et leurs cartes restent dans le compte après un arrêt et restent visibles, mais que plus rien n'est tamponné. Faites confirmer la portabilité par écrit, et testez l'export dès la période d'essai plutôt qu'au moment de partir.
 
@@ -119,9 +121,14 @@ Il n'y a pas de gagnant universel. Un salon de coiffure qui veut seulement rempl
 
 Dans les deux cas, faites la démonstration avec votre matériel : ajoutez une carte sur un iPhone et sur un Android, créditez un passage, déclenchez une récompense et envoyez une notification. Une mention Wallet sur une page produit ne dit rien de la fluidité réelle au comptoir.
 
+## Quand choisir Sydely plutôt que Grow Lot
+
+- vous voulez uniquement une carte de fidélité Wallet, sans jeu ni collecte d'avis ;
+- vous préférez une offre unique et simple à 29 € HT/mois.
+
 <div class="cta-block">
-  <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Demander une démo</a>
+ <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+ <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Demander une démo</a>
 </div>
 
 ## Sources

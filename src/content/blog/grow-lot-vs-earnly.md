@@ -9,20 +9,22 @@ faq:
   - question: "Earnly permet-il de collecter des avis Google ?"
     answer: "Non. Earnly est un programme de fidélité pur : points par QR code, récompenses, relances push et analytics. La collecte d'avis Google n'est pas intégrée au produit. Grow Lot, lui, fait de l'avis Google le cœur du dispositif : le client joue au comptoir, et l'invitation à laisser un avis est formulée séparément, sans contrepartie — jusqu'à +120 avis Google par mois en moyenne en restauration."
   - question: "Faut-il installer l'application Earnly pour être relancé ?"
-    answer: "Pour le client, non : sa carte de fidélité vit dans son navigateur, sans rien télécharger. Mais côté relances, Earnly n'a qu'un seul canal, la notification push — qui ne fonctionne que si le client a installé l'application consommateur, facultative. Grow Lot capture le prénom et l'email au moment du scan et relance par email, SMS et WhatsApp sans rien installer."
+    answer: "Pour le client, non : sa carte de fidélité vit dans son navigateur, sans rien télécharger. Mais côté relances, Earnly n'a qu'un seul canal, la notification push — qui ne fonctionne que si le client a installé l'application consommateur, facultative. Grow Lot capture le prénom et l'email au moment du scan et relance par email sans rien installer."
   - question: "Earnly propose-t-il une carte de fidélité dans Apple Wallet ou Google Wallet ?"
     answer: "Non. La carte cliente Earnly est une page web accessible au navigateur, avec QR code personnel. Grow Lot enregistre la carte de fidélité directement dans Apple Wallet et Google Wallet, où elle reste visible sur l'écran de verrouillage du client à chaque passage — un rappel de marque permanent."
   - question: "Quel outil pour plusieurs établissements ?"
     answer: "Earnly a la grille multi-établissements la plus transparente du marché : 59,90 € pour le 1er, puis 40 €, 35 €, 30 €, 25 € et 20 € HT/mois à partir du 6e établissement. Grow Lot traite les réseaux de 3 à 50+ établissements sur devis (offre Réseau), avec tableau de bord consolidé et supports physiques livrés par établissement."
   - question: "Grow Lot ou Earnly pour une boulangerie ou un salon ?"
-    answer: "Les deux ciblent les mêmes métiers (boulangerie, institut de beauté, salon, restaurant, caviste…). Earnly si vous voulez une fidélité pure par points, sans matériel, sans engagement, et être visible sur la carte de l'app Earnly. Grow Lot si votre priorité est aussi la note Google : roue de la fortune au comptoir, avis collectés dans la foulée, carte Wallet, relances email/SMS/WhatsApp — dès 19 € HT/mois."
+    answer: "Les deux ciblent les mêmes métiers (boulangerie, institut de beauté, salon, restaurant, caviste…). Earnly si vous voulez une fidélité pure par points, sans matériel, sans engagement, et être visible sur la carte de l'app Earnly. Grow Lot si votre priorité est aussi la note Google : roue de la fortune au comptoir, avis collectés dans la foulée, carte Wallet, relances email — dès 19 € HT/mois."
 ---
 
-Vous voulez faire revenir vos clients plus souvent ? **Grow Lot** et **Earnly** sont deux solutions françaises qui installent un QR code au comptoir — et font deux paris très différents sur ce qui ramène le client. Earnly structure la fidélité : des points crédités à chaque scan, des récompenses à échéance, des relances push segmentées. Grow Lot déclenche la fidélité : une roue de la fortune 100 % gagnante à chaque passage, un gain immédiat — et l'avis Google collecté dans la foulée.
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
+
+Vous voulez faire revenir vos clients plus souvent ? **Grow Lot** et **Earnly** sont deux solutions françaises qui installent un QR code au comptoir — et font deux paris très différents sur ce qui ramène le client. Earnly structure la fidélité : des points crédités à chaque scan, des récompenses à échéance, des relances push segmentées. Grow Lot déclenche la fidélité : 4 jeux (roue, quiz, Candy Pop, Tic Tac Toe), dont une roue 100 % gagnante à chaque passage, un gain immédiat — et l'avis Google collecté dans la foulée.
 
 **Earnly** est un logiciel de fidélité français (« Fait avec ♥ en France ») : le client reçoit son QR code personnel dans son navigateur sans rien installer, votre équipe le scanne à la caisse, les points sont crédités. Une application consommateur facultative (iOS et Android) ajoute les relances push et rend l'établissement visible sur une carte de commerces. Tarif public : 59,90 € HT/mois par établissement, sans engagement, sans matériel, sans frais d'installation.
 
-**Grow Lot** est une solution française de fidélisation et d'avis Google : roue de fortune 100 % gagnante et hub de 4 jeux au comptoir, carte de fidélité Apple et Google Wallet, canal de résolution interne pour les insatisfactions, collecte d'avis Google intégrée, relances email, SMS et WhatsApp. À partir de 19 € HT/mois.
+**Grow Lot** est une solution française de fidélisation et d'avis Google : roue de fortune 100 % gagnante et hub de 4 jeux au comptoir, carte de fidélité Apple et Google Wallet, canal de résolution interne pour les insatisfactions, collecte d'avis Google intégrée, relances email. À partir de 19 € HT/mois.
 
 Ce comparatif s'appuie sur les informations publiques consultées en octobre 2026 (sites officiels Earnly et Grow Lot, grilles tarifaires publiques). Les tarifs peuvent évoluer : vérifiez toujours les conditions affichées par chaque éditeur avant de vous abonner.
 
@@ -46,7 +48,6 @@ En résumé : **Earnly organise la fidélité de vos habitués ; Grow Lot crée 
 |---|---|---|
 | Programme de fidélité | ✅ Roue 100 % gagnante, hub de 4 jeux, carte Wallet | ✅ Points par QR code, 12 types de récompenses (points, visites, hybride) |
 | Collecte d'avis Google | ✅ Cœur du produit (+120 avis/mois en moyenne en restauration) | ❌ Non intégré au produit |
-| Filtre des insatisfactions | ✅ Canal de résolution interne | ❌ — |
 | Analyse IA des avis et réponses | ✅ Performance : analyse IA, réponses assistées, audit de visibilité | ❌ — |
 | Carte de fidélité client | ✅ Apple Wallet et Google Wallet natifs | ⚠️ Page web au navigateur, app facultative |
 | Relances clients | ✅ Email, SMS, WhatsApp (Performance : 5 000 emails/mois inclus) | ⚠️ Push uniquement, si l'app facultative est installée |
@@ -77,10 +78,10 @@ La grille Earnly, consultée en octobre 2026 (barème en vigueur affiché pour a
 Grow Lot structure différemment :
 
 - **Essentiel** : 19 € HT/mois avec engagement annuel (29 € HT/mois sans engagement). Panneau de comptoir personnalisé inclus, carte Wallet, hub de 4 jeux, 20 visuels IA par mois, anti-triche.
-- **Performance** (recommandée) : 59 € HT/mois avec engagement annuel (79 € sans). Ajoute actions illimitées, fiche Google connectée, analyse IA des avis et réponses assistées, 5 000 emails/mois, SMS et WhatsApp, audit IA, supports physiques (panneau + 500 flyers).
+- **Performance** (recommandée) : 59 € HT/mois avec engagement annuel (79 € sans). Ajoute actions illimitées, fiche Google connectée, analyse IA des avis et réponses assistées, 5 000 emails/mois, audit IA, supports physiques (panneau + 500 flyers).
 - **Réseau** : sur devis, pour 3 à 50+ établissements.
 
-Lecture honnête : le tarif unique sans engagement d'Earnly est une vraie clarté commerciale, et sa grille multi-établissements publique est la plus transparente du marché — Grow Lot répond « sur devis » sur le même sujet. Mais à périmètre purement fidélité, le palier d'entrée Grow Lot est **trois fois moins cher** (19 € HT/mois contre 59,90 €), et au même prix que l'abonnement Earnly mensuel, Grow Lot Performance ajoute ce qu'Earnly n'a pas : le flux d'avis Google, la carte Wallet, les relances email, SMS et WhatsApp, et les supports physiques livrés chez vous.
+Lecture honnête : le tarif unique sans engagement d'Earnly est une vraie clarté commerciale, et sa grille multi-établissements publique est la plus transparente du marché — Grow Lot répond « sur devis » sur le même sujet. Mais à périmètre purement fidélité, le palier d'entrée Grow Lot est **trois fois moins cher** (19 € HT/mois contre 59,90 €), et au même prix que l'abonnement Earnly mensuel, Grow Lot Performance ajoute ce qu'Earnly n'a pas : le flux d'avis Google, la carte Wallet, les relances email, et les supports physiques livrés chez vous.
 
 ---
 
@@ -94,19 +95,19 @@ C'est de la fidélité classique, bien exécutée : le client revient parce qu'i
 
 ### Grow Lot : le déclencheur au comptoir
 
-Grow Lot mise tout sur l'instant. Le client scanne le panneau, fait tourner la roue de la fortune, gagne un lot garanti — il repart avec quelque chose en main, pas avec une promesse. Sur le terrain, le dispositif convertit environ 50 % des scans en action, et la machine produit plus de 120 avis Google par mois en moyenne en restauration, au-delà de 10 000 avis collectés pour plus de 100 entreprises accompagnées. Là où le point crédité récompense la visite qui vient de se finir, la roue donne au client une raison d'en parler — et l'avis Google est demandé à ce moment précis, séparément, sans contrepartie.
+Grow Lot mise tout sur l'instant. Le client scanne le panneau, fait tourner la roue de la fortune, gagne un lot garanti — il repart avec quelque chose en main, pas avec une promesse. Sur le terrain, le dispositif convertit environ 50 % des scans en action, et la machine produit plus de 120 avis Google par mois en moyenne en restauration, selon les chiffres de l'éditeur accompagnées. Là où le point crédité récompense la visite qui vient de se finir, la roue donne au client une raison d'en parler — et l'avis Google est demandé à ce moment précis, séparément, sans contrepartie.
 
 Les deux psychologies fonctionnent. Mais une seule d'entre elles produit un effet secondaire que Google Search et Maps transforme en nouveaux clients : l'avis.
 
 ---
 
-## 3. Relances : le pari du push contre le trio email, SMS et WhatsApp
+## 3. Relances : le pari du push contre le trio email
 
 C'est peut-être la différence la plus structurante entre les deux produits — et elle est souvent invisible au premier coup d'œil.
 
 **Earnly n'a qu'un canal de relance : la notification push de son application consommateur.** Ce canal a des qualités réelles : il est inclus dans l'abonnement sans surcoût par message, avec de l'anti-spam sérieux (3 notifications promo maximum par client et par mois), des segments automatiques (VIP, inactifs, anniversaires) et des seuils réglables. Mais il a une condition structurelle : **il ne fonctionne que si le client a installé l'app** — qui est officiellement facultative. Tant qu'il ne l'a pas fait, votre base clients est mute : pas d'email, pas de SMS, rien.
 
-**Grow Lot capture le canal au moment du scan.** Prénom et email sont collectés à chaque partie jouée, avec le consentement du client. À partir de là, les relances partent par email (5 000/mois inclus en Performance), SMS et WhatsApp — des canaux qui ne demandent aucune installation et atteignent 100 % de la base, pas seulement les clients déjà conquis. L'anniversaire, l'inactif, le VIP : mêmes automatisations, mais sans la barrière de l'installation.
+**Grow Lot capture le canal au moment du scan.** Prénom et email sont collectés à chaque partie jouée, avec le consentement du client. À partir de là, les relances partent par email (5 000/mois inclus en Performance) — des canaux qui ne demandent aucune installation et atteignent 100 % de la base, pas seulement les clients déjà conquis. L'anniversaire, l'inactif, le VIP : mêmes automatisations, mais sans la barrière de l'installation.
 
 Lecture honnête : si votre clientèle est jeune et installe naturellement l'app d'un commerce qu'elle aime, le push Earnly est gratuit là où chaque SMS coûte. Mais construire une stratégie de relance sur une action supplémentaire du client — installer une app — c'est construire sur la partie la plus restreinte de sa base.
 
@@ -148,7 +149,7 @@ Rien n'empêche d'ailleurs de combiner : le QR points d'Earnly pour les habitué
 
 **Choisissez Earnly si** votre besoin est exclusivement la fidélité par points : un programme structuré, sans matériel, sans engagement, à tarif unique publié (59,90 € HT/mois, grille multi-établissements transparente), avec de vraies finesses produit (cohortes, segments, happy hours, billetterie, mode itinérant) et une visibilité locale dans l'app consommateur. C'est l'un des programmes de fidélité purs les plus propres du marché — mais il ne fabrique pas un seul avis, et sa relance unique dépend d'une app à installer.
 
-**Choisissez Grow Lot si** la note Google compte autant que la fréquence de visite : roue de fortune 100 % gagnante au comptoir, avis collectés dans la foulée (au-delà de 120 avis/mois en moyenne en restauration), insatisfactions filtrées en privé, carte Apple et Google Wallet, relances email, SMS et WhatsApp qui touchent toute la base dès le premier scan — dès **19 € HT/mois**, soit trois fois moins que le tarif Earnly pour un périmètre plus large.
+Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
 
 **En pratique :**
 - **Earnly** = le programme de fidélité pur, bien fait : des points, des push, une carte de commerces. Pour le client acquis, pas pour la conquête.
@@ -156,9 +157,14 @@ Rien n'empêche d'ailleurs de combiner : le QR points d'Earnly pour les habitué
 
 </div>
 
+## Quand choisir Earnly plutôt que Grow Lot
+
+- vous voulez un programme de fidélité à points simple, autour de 60 € HT/mois ;
+- vous n'avez pas besoin de collecte d'avis Google.
+
 <div class="cta-block">
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Créer un compte gratuit</a>
+ <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+ <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Créer un compte gratuit</a>
 </div>
 
 ---
@@ -166,33 +172,33 @@ Rien n'empêche d'ailleurs de combiner : le QR points d'Earnly pour les habitué
 ## Questions fréquentes
 
 <div class="faq-item">
-  <p class="faq-q">Quel est le prix d'Earnly ?</p>
-  <p class="faq-a">Earnly affiche un tarif unique : 59,90 € HT/mois par établissement, sans engagement, sans matériel et sans frais d'installation. En annuel, vous payez 10 mois sur 12 (2 mois offerts), soit 599 € HT/an pour le premier établissement. Pour les multi-établissements, le tarif glisse à 40 € pour le 2e, 35 €, 30 €, 25 € puis 20 € HT/mois à partir du 6e. Grow Lot démarre à 19 € HT/mois en Essentiel et 59 € HT/mois en Performance.</p>
+ <p class="faq-q">Quel est le prix d'Earnly ?</p>
+ <p class="faq-a">Earnly affiche un tarif unique : 59,90 € HT/mois par établissement, sans engagement, sans matériel et sans frais d'installation. En annuel, vous payez 10 mois sur 12 (2 mois offerts), soit 599 € HT/an pour le premier établissement. Pour les multi-établissements, le tarif glisse à 40 € pour le 2e, 35 €, 30 €, 25 € puis 20 € HT/mois à partir du 6e. Grow Lot démarre à 19 € HT/mois en Essentiel et 59 € HT/mois en Performance.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Earnly permet-il de collecter des avis Google ?</p>
-  <p class="faq-a">Non. Earnly est un programme de fidélité pur : points par QR code, récompenses, relances push et analytics. La collecte d'avis Google n'est pas intégrée au produit. Grow Lot, lui, fait de l'avis Google le cœur du dispositif : le client joue au comptoir, et l'invitation à laisser un avis est formulée séparément, sans contrepartie — jusqu'à +120 avis Google par mois en moyenne en restauration.</p>
+ <p class="faq-q">Earnly permet-il de collecter des avis Google ?</p>
+ <p class="faq-a">Non. Earnly est un programme de fidélité pur : points par QR code, récompenses, relances push et analytics. La collecte d'avis Google n'est pas intégrée au produit. Grow Lot, lui, fait de l'avis Google le cœur du dispositif : le client joue au comptoir, et l'invitation à laisser un avis est formulée séparément, sans contrepartie — jusqu'à +120 avis Google par mois en moyenne en restauration.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Faut-il installer l'application Earnly pour être relancé ?</p>
-  <p class="faq-a">Pour le client, non : sa carte de fidélité vit dans son navigateur, sans rien télécharger. Mais côté relances, Earnly n'a qu'un seul canal, la notification push — qui ne fonctionne que si le client a installé l'application consommateur, facultative. Grow Lot capture le prénom et l'email au moment du scan et relance par email, SMS et WhatsApp sans rien installer.</p>
+ <p class="faq-q">Faut-il installer l'application Earnly pour être relancé ?</p>
+ <p class="faq-a">Pour le client, non : sa carte de fidélité vit dans son navigateur, sans rien télécharger. Mais côté relances, Earnly n'a qu'un seul canal, la notification push — qui ne fonctionne que si le client a installé l'application consommateur, facultative. Grow Lot capture le prénom et l'email au moment du scan et relance par email sans rien installer.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Earnly propose-t-il une carte de fidélité dans Apple Wallet ou Google Wallet ?</p>
-  <p class="faq-a">Non. La carte cliente Earnly est une page web accessible au navigateur, avec QR code personnel. Grow Lot enregistre la carte de fidélité directement dans Apple Wallet et Google Wallet, où elle reste visible sur l'écran de verrouillage du client à chaque passage — un rappel de marque permanent.</p>
+ <p class="faq-q">Earnly propose-t-il une carte de fidélité dans Apple Wallet ou Google Wallet ?</p>
+ <p class="faq-a">Non. La carte cliente Earnly est une page web accessible au navigateur, avec QR code personnel. Grow Lot enregistre la carte de fidélité directement dans Apple Wallet et Google Wallet, où elle reste visible sur l'écran de verrouillage du client à chaque passage — un rappel de marque permanent.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Quel outil pour plusieurs établissements ?</p>
-  <p class="faq-a">Earnly a la grille multi-établissements la plus transparente du marché : 59,90 € pour le 1er, puis 40 €, 35 €, 30 €, 25 € et 20 € HT/mois à partir du 6e établissement. Grow Lot traite les réseaux de 3 à 50+ établissements sur devis (offre Réseau), avec tableau de bord consolidé et supports physiques livrés par établissement.</p>
+ <p class="faq-q">Quel outil pour plusieurs établissements ?</p>
+ <p class="faq-a">Earnly a la grille multi-établissements la plus transparente du marché : 59,90 € pour le 1er, puis 40 €, 35 €, 30 €, 25 € et 20 € HT/mois à partir du 6e établissement. Grow Lot traite les réseaux de 3 à 50+ établissements sur devis (offre Réseau), avec tableau de bord consolidé et supports physiques livrés par établissement.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Grow Lot ou Earnly pour une boulangerie ou un salon ?</p>
-  <p class="faq-a">Les deux ciblent les mêmes métiers (boulangerie, institut de beauté, salon, restaurant, caviste…). Earnly si vous voulez une fidélité pure par points, sans matériel, sans engagement, et être visible sur la carte de l'app Earnly. Grow Lot si votre priorité est aussi la note Google : roue de fortune au comptoir, avis collectés dans la foulée, carte Wallet, relances email/SMS/WhatsApp — dès 19 € HT/mois.</p>
+ <p class="faq-q">Grow Lot ou Earnly pour une boulangerie ou un salon ?</p>
+ <p class="faq-a">Les deux ciblent les mêmes métiers (boulangerie, institut de beauté, salon, restaurant, caviste…). Earnly si vous voulez une fidélité pure par points, sans matériel, sans engagement, et être visible sur la carte de l'app Earnly. Grow Lot si votre priorité est aussi la note Google : roue de fortune au comptoir, avis collectés dans la foulée, carte Wallet, relances email — dès 19 € HT/mois.</p>
 </div>
 
 ## À lire aussi

@@ -6,6 +6,8 @@ date: "2026-08-11"
 image: "/og-default.png"
 ---
 
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
+
 ## Grow Lot vs RushUp : le comparatif 2026
 
 Pour un restaurant ou un commerce de proximité, obtenir un avis Google ne suffit pas : il faut aussi donner envie au client de revenir. **Grow Lot** et **RushUp** utilisent tous les deux une expérience gamifiée accessible par QR code, mais leur proposition n'est pas exactement la même.
@@ -27,7 +29,7 @@ Ce comparatif s'appuie sur les informations publiques consultées le 11 août 20
 | **Rappels automatiques** | Parcours et relances marketing | Rappels automatiques mis en avant par RushUp |
 | **Fichier clients** | Collecte et segmentation selon le parcours | Fichier clients présenté comme fonctionnalité |
 | **Application mobile** | Non présenté comme fonctionnalité principale | Application mobile disponible pour les établissements équipés |
-| **SMS / email marketing** | Relances email et SMS intégrées (WhatsApp sur Performance) | Fonctionnalités marketing et relances à vérifier selon le plan |
+| **SMS / email marketing** | Relances email et SMS intégrées  | Fonctionnalités marketing et relances à vérifier selon le plan |
 | **Supports physiques** | Panneau de comptoir inclus partout (500 flyers avec Performance) | QR code et supports proposés selon l'offre |
 | **Pour qui ?** | Commerce qui veut créer une habitude de retour | Restaurant ou commerce qui veut accélérer sa collecte d'avis avec un jeu |
 
@@ -55,7 +57,7 @@ Cette entrée de gamme chez RushUp (29 € HT/mois en annuel) est comparable au 
 
 ### Une récompense qui crée un vrai moment en point de vente
 
-Grow Lot (+100 entreprises accompagnées, +10 000 avis collectés et 94 % de clients satisfaits) s'appuie sur une roue de récompenses **100 % gagnante** et un hub de 4 jeux. Le client ne voit pas uniquement une demande d'avis : il participe à une animation, gagne une récompense et associe cette expérience à l'établissement.
+Grow Lot (des résultats documentés par l'éditeur et un niveau de satisfaction déclaré par l'éditeur) s'appuie sur une roue de récompenses **100 % gagnante** et un hub de 4 jeux. Le client ne voit pas uniquement une demande d'avis : il participe à une animation, gagne une récompense et associe cette expérience à l'établissement.
 
 Cette mécanique est pertinente pour les commerces qui peuvent installer un panneau de comptoir personnalisé (inclus dans toutes les offres Grow Lot) ou distribuer des flyers (500 flyers inclus avec Performance). Elle donne à l'équipe un discours simple : « Scannez, participez et découvrez votre récompense. »
 
@@ -85,7 +87,7 @@ Grow Lot est plus adapté si vous voulez faire de cette animation un rendez-vous
 
 Avec son offre gratuite annoncée et son premier plan public à 29 € HT/mois en annuel, RushUp est séduisant pour tester la mécanique avec un risque limité. Vérifiez cependant les quotas inclus et les coûts d'options avant de calculer votre ROI.
 
-Grow Lot débute dès 19 € HT/mois (Essentiel) et propose sa suite tout inclus Performance à 59 € HT/mois. Son intérêt se mesure à l'ensemble du dispositif inclus (panneau de comptoir, 500 flyers en Performance, cartes de fidélité Apple et Google Wallet, relances email et SMS intégrées, WhatsApp sur Performance). Si vous utilisez réellement les relances, les jeux et les outils de fidélisation, le rapport valeur/prix est particulièrement avantageux.
+Grow Lot débute dès 19 € HT/mois (Essentiel) et propose sa suite tout inclus Performance à 59 € HT/mois. Son intérêt se mesure à l'ensemble du dispositif inclus (panneau de comptoir, 500 flyers en Performance, cartes de fidélité Apple et Google Wallet, relances email intégrées, ). Si vous utilisez réellement les relances, les jeux et les outils de fidélisation, le rapport valeur/prix est particulièrement avantageux.
 
 ## Quel outil choisir selon votre objectif ?
 
@@ -113,6 +115,11 @@ Grow Lot débute dès 19 € HT/mois (Essentiel) et propose sa suite tout inclus
 
 En résumé : **choisissez RushUp pour activer rapidement un jeu d'avis Google ; choisissez Grow Lot pour transformer ce moment en programme de fidélisation durable**. Dans les deux cas, mesurez le taux de participation, le nombre de retours en magasin et la qualité des avis — pas uniquement le nombre de scans.
 
+## Quand choisir RushUp plutôt que Grow Lot
+
+- vous voulez un outil centré sur les avis Google avec une prise en main rapide ;
+- vous n'avez pas besoin de gamification ni de fidélisation.
+
 ## FAQ : questions fréquentes
 
 **RushUp est-il gratuit ?**
@@ -125,7 +132,7 @@ Les informations publiques consultées mentionnent une formule payante à 39 €
 
 **Grow Lot est-il plus cher que RushUp ?**
 
-Non. Avec son offre Essentiel dès 19 € HT/mois (29 € HT/mois sans engagement), Grow Lot est même moins cher que la première formule payante de RushUp (29 à 39 € HT/mois). Pour accéder à la suite tout inclus, Grow Lot Performance est proposé à 59 € HT/mois (79 € HT/mois sans engagement). La bonne comparaison dépend des outils inclus : cartes de fidélité Apple/Google Wallet, hub 4 jeux, relances email/SMS/WhatsApp et supports physiques fournis.
+Non. Avec son offre Essentiel dès 19 € HT/mois (29 € HT/mois sans engagement), Grow Lot est même moins cher que la première formule payante de RushUp (29 à 39 € HT/mois). Pour accéder à la suite tout inclus, Grow Lot Performance est proposé à 59 € HT/mois (79 € HT/mois sans engagement). La bonne comparaison dépend des outils inclus : cartes de fidélité Apple/Google Wallet, hub 4 jeux, relances email et supports physiques fournis.
 
 **Les deux outils utilisent-ils un QR code ?**
 
@@ -133,7 +140,7 @@ Oui. Le QR code sert de point d'entrée vers le jeu et le parcours d'engagement.
 
 **Peut-on offrir une récompense en échange d'un avis Google ?**
 
-Il faut éviter de conditionner la récompense à un avis positif ou de filtrer les clients mécontents. Présentez clairement la demande, laissez le client choisir librement et vérifiez les règles Google ainsi que les obligations applicables à votre activité.
+Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
 
 **Quel outil choisir pour un restaurant ?**
 
@@ -152,6 +159,6 @@ C'est possible, mais le doublon risque de compliquer le parcours et le suivi. Co
 
 ## Transparence
 
-Cet article est un comparatif indépendant rédigé par **Thomas Remy**. Les liens Grow Lot sont des liens suivis : ils permettent de mesurer les inscriptions issues de kdokdo.com et peuvent donner lieu à une commission, sans coût supplémentaire pour l'utilisateur.
+Cet article est un comparatif édité par l'équipe Grow Lot. Les liens Grow Lot sont des liens suivis : ils permettent de mesurer les inscriptions issues de kdokdo.com et peuvent donner lieu à une commission, sans coût supplémentaire pour l'utilisateur.
 
 *Dernière vérification des informations publiques : 11 août 2026.*

@@ -7,7 +7,7 @@ author: "Thomas Remy"
 image: "/og-default.png"
 faq:
   - question: "Grow Lot et Fidelatoo font-ils la même chose ?"
-    answer: "Les deux remplacent la carte de fidélité papier par une carte numérique, mais avec deux mécaniques différentes. Fidelatoo est un programme à points : le client cumule des points à chaque passage, en caisse ou via son Wallet, et les échange contre des paliers de récompenses. Grow Lot est un jeu au comptoir : le client scanne un QR code, tourne une roue 100 % gagnante, repart avec un lot et sa carte de fidélité Apple et Google Wallet. Fidelatoo met l'accent sur les points et les campagnes SMS, Grow Lot sur le jeu, la fiche Google et les relances."
+    answer: "Les deux remplacent la carte de fidélité papier par une carte numérique, mais avec deux mécaniques différentes. Fidelatoo est un programme à points : le client cumule des points à chaque passage, en caisse ou via son Wallet, et les échange contre des paliers de récompenses. Grow Lot est un jeu au comptoir : le client scanne un QR code, tourne une roue 100 % gagnante, repart avec un lot et sa carte de fidélité Apple et Google Wallet. Fidelatoo met l'accent sur les points et les relances email, Grow Lot sur le jeu, la fiche Google et les relances."
   - question: "Combien coûte Fidelatoo ?"
     answer: "Fidelatoo affiche un tarif unique : 25 € HT/mois avec engagement d'un an (deux mois offerts sur la grille affichée en décembre 2026, soit environ 250 € HT la première année) ou 30 € HT/mois sans engagement, soit 360 € HT par an. Il n'y a pas de frais d'installation. Les SMS sont facturés à l'usage, 0,06 € l'unité. L'essai est gratuit pendant 14 jours."
   - question: "Combien coûte Grow Lot ?"
@@ -20,6 +20,8 @@ faq:
     answer: "Techniquement oui, mais c'est rarement une bonne idée : les deux outils demandent au client d'adhérer à un programme de fidélité au même comptoir. Deux cartes Wallet, deux soldes de points et deux bases clients à animer créent de la confusion pour l'équipe comme pour le client. Mieux vaut choisir une mécanique principale, puis compléter avec un outil qui ne recouvre pas le même terrain."
 ---
 
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
+
 ## Grow Lot vs Fidelatoo : deux façons de faire revenir un client
 
 Un commerçant qui cherche à remplacer sa carte de fidélité papier tombe vite sur deux familles d'outils. D'un côté les programmes à points, héritiers directs du tampon sur carton : plus le client dépense, plus il cumule, et plus il approche d'une récompense. De l'autre les mécaniques de jeu, qui misent sur l'expérience au comptoir pour déclencher le retour.
@@ -30,7 +32,7 @@ Ce comparatif s'appuie sur les pages publiques des deux éditeurs, consultées l
 
 ## En résumé : programme à points contre jeu au comptoir
 
-**Fidelatoo** est une application de fidélisation pour commerces de proximité, lancée en 2021, revendiquant plus de 5 000 commerçants dans 25 pays et 500 000 utilisateurs finaux. Le principe est un programme à points entièrement configurable : 1 € dépensé = 1 point, ou 1 passage en caisse = 1 point, avec des paliers de récompenses, une carte Apple et Google Wallet, des campagnes SMS et des notifications push. Prix unique de 25 à 30 € HT/mois, sans frais d'installation, avec un essai gratuit de 14 jours.
+**Fidelatoo** est une application de fidélisation pour commerces de proximité, lancée en 2021, revendiquant plus de 5 000 commerçants dans 25 pays et 500 000 utilisateurs finaux. Le principe est un programme à points entièrement configurable : 1 € dépensé = 1 point, ou 1 passage en caisse = 1 point, avec des paliers de récompenses, une carte Apple et Google Wallet, des relances email et des notifications push. Prix unique de 25 à 30 € HT/mois, sans frais d'installation, avec un essai gratuit de 14 jours.
 
 **Grow Lot** est un outil français de fidélisation et de collecte d'avis pour commerces physiques. Le client scanne un QR code au comptoir, joue à une roue **100 % gagnante** et repart avec un lot, sa carte de fidélité Wallet et un parcours de relances. L'offre Performance ajoute la fiche Google connectée, les réponses aux avis assistées par IA et un audit de visibilité sur ChatGPT et Perplexity. Prix public : 19 € HT/mois en Essentiel annuel, 59 € HT/mois en Performance annuel.
 
@@ -93,7 +95,7 @@ La mécanique est celle d'une carte à points classique, mais paramétrable : cu
 
 Le client peut présenter son QR code Wallet ou simplement donner son numéro de téléphone en caisse. C'est un point d'ergonomie important : aucune application n'est imposée au client, ce qui lève la principale friction des programmes de fidélité.
 
-Côté animation, Fidelatoo fournit des campagnes SMS facturées à l'usage (0,06 € l'unité), des notifications push illimitées, des statistiques de fréquentation et d'achat, l'import du fichier clients et la gestion des accès collaborateurs. Le support se fait par WhatsApp, par téléphone et par coaching à la configuration, ce que les avis publics mettent régulièrement en avant. Les applications sont notées 4,6 sur l'App Store et 4,4 sur Google Play.
+Côté animation, Fidelatoo fournit des relances email facturées à l'usage (0,06 € l'unité), des notifications push illimitées, des statistiques de fréquentation et d'achat, l'import du fichier clients et la gestion des accès collaborateurs. Le support se fait par WhatsApp, par téléphone et par coaching à la configuration, ce que les avis publics mettent régulièrement en avant. Les applications sont notées 4,6 sur l'App Store et 4,4 sur Google Play.
 
 ### Le booster d'avis Google et sa zone grise
 
@@ -126,7 +128,7 @@ La vraie question n'est donc pas « qui est le moins cher », mais « qu'est-ce 
 **Choisissez Fidelatoo si** :
 
 - vous voulez un programme à points classique, avec des paliers et un cumul au montant dépensé ;
-- votre équipe est à l'aise avec une application mobile et des campagnes SMS régulières ;
+- votre équipe est à l'aise avec une application mobile et des relances email régulières ;
 - vous gérez plusieurs points de vente et voulez un programme unique sans surcoût par site ;
 - vous voulez tester sans engagement, avec 14 jours gratuits et aucun frais d'installation ;
 - vous cherchez une solution simple, sans couche IA ni fiche Google connectée.
@@ -147,47 +149,52 @@ Les deux outils coûtent presque la même chose. Ils ne demandent pas la même c
 
 **Fidelatoo** est un très bon programme de fidélité à points pour un indépendant qui veut démarrer vite, sans frais d'installation et sans engagement, avec une carte Wallet et un pilotage depuis son téléphone. Sa limite est double : il faut animer le programme en continu (SMS payants à l'unité) pour que les points servent à quelque chose, et le booster d'avis Google repose sur une contrepartie que les règles de Google interdisent, ce qui met la fiche en risque.
 
-**Grow Lot** est le choix le plus direct pour un commerce qui veut faire revenir ses clients dès la première visite et collecter des avis Google propres, sans contrepartie. La roue 100 % gagnante est immédiatement comprise par l'équipe comme par le client, la carte Wallet ne demande aucune installation, et l'offre Performance couvre les avis, les emails et la visibilité IA pour 708 € HT par an. Sa limite est claire : pas de programme à points au montant dépensé, pas d'intégration caisse généralisée.
+**Grow Lot** est le choix le plus direct pour un commerce qui veut faire revenir ses clients dès la première visite et collecter des avis Google propres, sans contrepartie. La roue 100 % gagnante est immédiatement comprise par l'équipe comme par le client, la carte Wallet ne demande aucune installation, et l'offre Performance couvre les avis, les emails et la visibilité IA pour 708 € HT par an. Sa limite est claire : pas de programme à points au montant dépensé, caisses compatibles : Square, SumUp, Zettle, Lightspeed, Clover, Shopify POS, Dolibarr/TakePOS, plus API et webhooks généralisée.
 
 En résumé : **Fidelatoo pour un programme à points piloté au SMS, Grow Lot pour un jeu au comptoir doublé d'une carte Wallet et d'une stratégie d'avis Google.** Si votre problème est la fréquence de visite, les deux fonctionnent. Si votre problème est l'avis Google et la preuve sociale, Grow Lot est mieux outillé.
 
 </div>
 
+## Quand choisir Fidelatoo plutôt que Grow Lot
+
+- vous voulez un programme à points piloté au SMS, dès 25 € HT/mois ;
+- vous cherchez une carte de fidélité à points sans jeu au comptoir.
+
 <div class="cta-block">
-  <a href="https://taap.it/RYNFv38" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://taap.it/jtQJUGy" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Démarrer avec Grow Lot</a>
+ <a href="https://taap.it/RYNFv38" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+ <a href="https://taap.it/jtQJUGy" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Démarrer avec Grow Lot</a>
 </div>
 
 ## Questions fréquentes
 
 <div class="faq-item">
-  <p class="faq-q">Grow Lot et Fidelatoo font-ils la même chose ?</p>
-  <p class="faq-a">Les deux remplacent la carte papier par une carte numérique, avec deux mécaniques différentes. Fidelatoo est un programme à points : cumul à chaque passage, paliers de récompenses, campagnes SMS. Grow Lot est un jeu au comptoir : QR code, roue 100 % gagnante, lot immédiat, puis carte de fidélité Apple et Google Wallet. Fidelatoo insiste sur les points, Grow Lot sur le jeu, la fiche Google et les relances.</p>
+ <p class="faq-q">Grow Lot et Fidelatoo font-ils la même chose ?</p>
+ <p class="faq-a">Les deux remplacent la carte papier par une carte numérique, avec deux mécaniques différentes. Fidelatoo est un programme à points : cumul à chaque passage, paliers de récompenses, relances email. Grow Lot est un jeu au comptoir : QR code, roue 100 % gagnante, lot immédiat, puis carte de fidélité Apple et Google Wallet. Fidelatoo insiste sur les points, Grow Lot sur le jeu, la fiche Google et les relances.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Combien coûte Fidelatoo ?</p>
-  <p class="faq-a">25 € HT/mois avec engagement d'un an (deux mois offerts sur la grille de décembre 2026, soit environ 250 € HT la première année) ou 30 € HT/mois sans engagement, soit 360 € HT par an. Aucun frais d'installation, essai gratuit de 14 jours. Les SMS sont facturés 0,06 € l'unité en plus de l'abonnement.</p>
+ <p class="faq-q">Combien coûte Fidelatoo ?</p>
+ <p class="faq-a">25 € HT/mois avec engagement d'un an (deux mois offerts sur la grille de décembre 2026, soit environ 250 € HT la première année) ou 30 € HT/mois sans engagement, soit 360 € HT par an. Aucun frais d'installation, essai gratuit de 14 jours. Les SMS sont facturés 0,06 € l'unité en plus de l'abonnement.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Combien coûte Grow Lot ?</p>
-  <p class="faq-a">Essentiel à 19 € HT/mois en annuel (29 € sans engagement, 228 € HT par an) et Performance à 59 € HT/mois en annuel (79 € sans engagement, 708 € HT par an). L'offre Réseau est sur devis dès 3 établissements, chaque site supplémentaire coûte 17 € HT/mois et l'installation clé en main 49 € HT, en option.</p>
+ <p class="faq-q">Combien coûte Grow Lot ?</p>
+ <p class="faq-a">Essentiel à 19 € HT/mois en annuel (29 € sans engagement, 228 € HT par an) et Performance à 59 € HT/mois en annuel (79 € sans engagement, 708 € HT par an). L'offre Réseau est sur devis dès 3 établissements, chaque site supplémentaire coûte 17 € HT/mois et l'installation clé en main 49 € HT, en option.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Fidelatoo propose-t-il une carte Apple Wallet et Google Wallet ?</p>
-  <p class="faq-a">Oui. Le client ajoute sa carte dans Apple Wallet ou Google Wallet et présente son QR code en caisse, ou donne simplement son numéro de téléphone. Grow Lot fonctionne aussi avec une carte Wallet, créée dès la participation au jeu, sans application à installer côté client.</p>
+ <p class="faq-q">Fidelatoo propose-t-il une carte Apple Wallet et Google Wallet ?</p>
+ <p class="faq-a">Oui. Le client ajoute sa carte dans Apple Wallet ou Google Wallet et présente son QR code en caisse, ou donne simplement son numéro de téléphone. Grow Lot fonctionne aussi avec une carte Wallet, créée dès la participation au jeu, sans application à installer côté client.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Lequel est le plus rapide à mettre en place ?</p>
-  <p class="faq-a">Fidelatoo est pensé pour une mise en route en autonomie depuis l'application mobile, annoncée en 15 minutes, avec 14 jours d'essai gratuit et aucun frais d'installation. Grow Lot se déploie aussi en quelques minutes avec un QR code, mais passe par une démo avant l'abonnement et propose une installation clé en main à 49 € HT.</p>
+ <p class="faq-q">Lequel est le plus rapide à mettre en place ?</p>
+ <p class="faq-a">Fidelatoo est pensé pour une mise en route en autonomie depuis l'application mobile, annoncée en 15 minutes, avec 14 jours d'essai gratuit et aucun frais d'installation. Grow Lot se déploie aussi en quelques minutes avec un QR code, mais passe par une démo avant l'abonnement et propose une installation clé en main à 49 € HT.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Peut-on utiliser Grow Lot et Fidelatoo en même temps ?</p>
-  <p class="faq-a">Techniquement oui, mais c'est rarement pertinent : les deux outils demandent au même client d'adhérer à un programme au même comptoir. Deux cartes Wallet, deux soldes et deux bases à animer créent de la confusion. Mieux vaut choisir une mécanique principale et compléter avec un outil qui ne recouvre pas le même terrain.</p>
+ <p class="faq-q">Peut-on utiliser Grow Lot et Fidelatoo en même temps ?</p>
+ <p class="faq-a">Techniquement oui, mais c'est rarement pertinent : les deux outils demandent au même client d'adhérer à un programme au même comptoir. Deux cartes Wallet, deux soldes et deux bases à animer créent de la confusion. Mieux vaut choisir une mécanique principale et compléter avec un outil qui ne recouvre pas le même terrain.</p>
 </div>
 
 ## Ressources et liens utiles
@@ -204,6 +211,6 @@ En résumé : **Fidelatoo pour un programme à points piloté au SMS, Grow Lot p
 
 ## Transparence
 
-Cet article est un comparatif indépendant rédigé par **Thomas Remy**. Les liens Grow Lot sont des liens suivis : ils permettent de mesurer les inscriptions issues de kdokdo.com et peuvent donner lieu à une commission, sans coût supplémentaire pour l'utilisateur. Aucun partenariat commercial ne lie kdokdo.com à Fidelatoo.
+Cet article est un comparatif édité par l'équipe Grow Lot. Les liens Grow Lot sont des liens suivis : ils permettent de mesurer les inscriptions issues de kdokdo.com et peuvent donner lieu à une commission, sans coût supplémentaire pour l'utilisateur. Aucun partenariat commercial ne lie kdokdo.com à Fidelatoo.
 
 *Dernière vérification des offres Grow Lot et Fidelatoo : 6 décembre 2026. Les tarifs et fonctionnalités des deux éditeurs peuvent évoluer. Les deux grilles sont publiques, mais Fidelatoo facture les SMS à l'usage : le coût réel dépend donc du volume de campagnes.*

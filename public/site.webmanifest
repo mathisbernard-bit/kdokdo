@@ -1,7 +1,7 @@
 {
   "name": "kdokdo",
   "short_name": "kdokdo",
-  "description": "Comparatifs indépendants de logiciels de fidélisation et d'avis Google",
+  "description": "Blog édité par l'équipe Grow Lot de logiciels de fidélisation et d'avis Google",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",

@@ -14,16 +14,18 @@ faq:
   - question: "123Hector est-il adapté aux parcs de loisirs, musées et sites touristiques ?"
     answer: "Oui, c'est sa cible affichée : hôtels et campings, restaurants, escape games, parcs de loisirs, musées, zoos, parcs d'attractions et attractions touristiques. Son offre multi-lieux (Pro 5 lieux, Enterprise 10 lieux) et son indice de réputation /100 parlent aux sites à fort volume d'avis. Grow Lot vise les commerces physiques qui reçoivent leur clientèle au comptoir : restaurants, salons, boutiques, artisanats."
   - question: "123Hector fidélise-t-il les clients, comme Grow Lot ?"
-    answer: "Non. 123Hector s'arrête à l'avis : il n'y a ni roue de la fortune, ni carte de fidélité, ni relances marketing. Grow Lot combine collecte d'avis et fidélisation : roue 100 % gagnante, hub de 4 jeux, carte Apple et Google Wallet, relances email, SMS et WhatsApp, base clients exploitable."
+    answer: "Non. 123Hector s'arrête à l'avis : il n'y a ni roue de la fortune, ni carte de fidélité, ni relances marketing. Grow Lot combine collecte d'avis et fidélisation : roue 100 % gagnante, hub de 4 jeux, carte Apple et Google Wallet, relances email, base clients exploitable."
   - question: "Peut-on utiliser Grow Lot et 123Hector ensemble ?"
     answer: "Oui, ils sont complémentaires : 123Hector gère et analyse les avis existants, Grow Lot crée le flux de nouveaux avis et la fidélisation. Pour un budget serré, il faut choisir : si votre fiche manque d'avis, Grow Lot d'abord (le flux d'avis est le premier levier de note et de visibilité) ; si votre fiche en reçoit déjà beaucoup et que vous n'arrivez plus à répondre, 123Hector est pertinent. Grow Lot Performance couvre déjà analyse IA et réponses au quotidien."
 ---
+
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
 
 Vous voulez une fiche Google qui convertit ? **Grow Lot** et **123Hector** sont deux solutions françaises qui travaillent le même terrain — les avis Google — mais de chaque côté du problème. 123Hector lit vos avis, vous dit ce que vos clients reprochent et rédige une réponse à chaque avis. Grow Lot fait en sorte qu'il y ait des avis à lire : le comptoir devient un dispositif de collecte et de fidélisation dont l'avis Google est le moteur.
 
 **123Hector** est un SaaS français (SASU Architecture in the Sky, RCS Limoges) qui lit vos avis Google, Tripadvisor et Yelp, découpe chaque avis par sujet (accueil, attente, propreté, prix…), vous compare aux établissements autour de vous et rédige une réponse prête à publier pour chaque avis, dans votre ton et dans la langue du client. Un e-mail le lundi, une alerte à chaque mauvais avis, un rapport chaque mois. Tarifs publics : 29 € HT/mois pour 1 lieu, 69 € pour 5, 199 € pour 10, sans engagement.
 
-**Grow Lot** est une solution française pour les commerces physiques : roue de la fortune 100 % gagnante et hub de 4 jeux, carte de fidélité Apple et Google Wallet, canal de résolution interne pour les insatisfactions, relances email, SMS et WhatsApp, supports physiques au comptoir. À partir de 19 € HT/mois.
+**Grow Lot** est une solution française pour les commerces physiques : roue de la fortune 100 % gagnante et hub de 4 jeux, carte de fidélité Apple et Google Wallet, canal de résolution interne pour les insatisfactions, relances email, supports physiques au comptoir. À partir de 19 € HT/mois.
 
 Ce comparatif s'appuie sur les informations publiques consultées en octobre 2026 (site officiel 123Hector, grille tarifaire publique). Les tarifs peuvent évoluer : vérifiez toujours les conditions affichées par chaque éditeur avant de vous abonner.
 
@@ -33,7 +35,7 @@ Ce comparatif s'appuie sur les informations publiques consultées en octobre 202
 
 **123Hector** part du constat que la plupart des établissements ont déjà des avis — et n'en font rien. Pas assez de réponses, des plaintes qui reviennent sans jamais être traitées à la racine, aucune vision de ce que font les concurrents d'à côté. Son produit : une lecture continue de vos fiches (Google lu toutes les 15 minutes une fois la fiche connectée, Tripadvisor et Yelp quotidiennement en Pro), une analyse par sujet, un indice de réputation sur 100, et un brouillon de réponse rédigé pour chaque avis non répondu. C'est un outil d'exploitation de l'existant, pensé pour les lieux à fort volume d'avis : hôtels, restaurants, parcs, musées, zoos.
 
-**Grow Lot** part d'un autre constat : la note d'une fiche dépend d'abord du flux d'avis frais. Son produit transforme le point de vente : le client scanne le panneau de comptoir, joue à la roue de la fortune, gagne un lot garanti, enregistre sa carte de fidélité dans son Wallet — et laisse un avis dans la foulée. Les insatisfactions partent dans un canal de résolution interne, les relances email, SMS et WhatsApp ramènent les clients. C'est une suite de fidélisation dont l'avis Google est un pilier.
+**Grow Lot** part d'un autre constat : la note d'une fiche dépend d'abord du flux d'avis frais. Son produit transforme le point de vente : le client scanne le panneau de comptoir, joue à la roue de la fortune, gagne un lot garanti, enregistre sa carte de fidélité dans son Wallet — et laisse un avis dans la foulée. Les insatisfactions partent dans un canal de résolution interne, les relances email ramènent les clients. C'est une suite de fidélisation dont l'avis Google est un pilier.
 
 En résumé : **123Hector fait parler les avis que vous avez déjà, Grow Lot crée les avis dont vous voulez parler.**
 
@@ -52,7 +54,6 @@ En résumé : **123Hector fait parler les avis que vous avez déjà, Grow Lot cr
 | Comparaison concurrentielle | ✅ Audit de visibilité IA (Performance) | ✅ Voisins comparés sujet par sujet |
 | Indice / score de réputation | ⚠️ Audit IA de visibilité locale | ✅ Indice de réputation /100 |
 | Alertes mauvais avis | ✅ Réponses et suivi (Performance) | ✅ Alerte temps réel + e-mail du lundi |
-| Filtre d'avis négatifs avant publication | ✅ Canal de résolution interne | ❌ Analyse a posteriori |
 | Roue de la fortune / gamification | ✅ 100 % gagnante, hub de 4 jeux | ❌ |
 | Carte de fidélité numérique | ✅ Apple et Google Wallet | ❌ |
 | Relances marketing (retour client) | ✅ Email, SMS, WhatsApp (Performance) | ❌ |
@@ -78,7 +79,7 @@ La grille 123Hector, consultée en octobre 2026, est publique et simple :
 Grow Lot :
 
 - **Essentiel** : 19 € HT/mois avec engagement annuel (29 € HT/mois sans engagement). Panneau de comptoir personnalisé inclus, carte de fidélité Wallet, hub de 4 jeux, 2 actions au choix, 20 visuels IA/mois, anti-triche.
-- **Performance** (recommandée) : 59 € HT/mois avec engagement annuel (79 € HT/mois sans engagement). Ajoute actions illimitées, fiche Google connectée, 5 000 emails/mois + SMS et WhatsApp, analyse IA des avis, réponses assistées, audit IA, widgets et support prioritaire. Panneau + 500 flyers inclus.
+- **Performance** (recommandée) : 59 € HT/mois avec engagement annuel (79 € HT/mois sans engagement). Ajoute actions illimitées, fiche Google connectée, 5 000 emails/mois, analyse IA des avis, réponses assistées, audit IA, widgets et support prioritaire. Panneau + 500 flyers inclus.
 - **Réseau** : sur devis, pour 3 à 50+ établissements.
 
 Lecture honnête : les deux grilles sont transparentes et sans surprise. Mais elles ne facturent pas la même chose : 123Hector facture le volume d'avis lus (100, 250 ou 500 par mois selon le plan), Grow Lot facture le dispositif qui crée les avis et la fidélisation, en illimité. Pour un commerce qui reçoit, le palier d'entrée Grow Lot est **10 € moins cher** que le Starter 123Hector — pour un périmètre que 123Hector ne couvre pas : la création du flux d'avis.
@@ -95,7 +96,7 @@ C'est un excellent outil d'exploitation. Mais il a une limite structurelle : **i
 
 ### Grow Lot : la machine à créer des avis
 
-Grow Lot attaque le problème en amont. Le client scanne le panneau au comptoir, fait tourner la roue de la fortune, gagne un lot garanti — et depuis cette position de gratitude, l'invitation à laisser un avis Google est formulée, séparément, sans contrepartie. Les insatisfactions sont orientées vers un canal de résolution interne : le commerce garde la main pour répondre avant qu'une note salée ne s'affiche. Sur le terrain, le dispositif produit **+120 avis Google/mois en moyenne en restauration, +10 000 avis collectés, +100 entreprises accompagnées**, avec un taux de conversion scan → action autour de 50 %.
+Grow Lot attaque le problème en amont. Le client scanne le panneau au comptoir, fait tourner la roue de la fortune, gagne un lot garanti — et depuis cette position de gratitude, l'invitation à laisser un avis Google est formulée, séparément, sans contrepartie. Les insatisfactions sont orientées vers un canal de résolution interne : le commerce garde la main pour répondre avant qu'une note salée ne s'affiche. Sur le terrain, le dispositif produit **+120 avis Google/mois en moyenne en restauration, des avis collectés selon l'éditeur, des commerces de tailles variées**, avec un taux de conversion scan → action autour de 50 %.
 
 Le duo gagnant existe d'ailleurs dans Grow Lot Performance : la collecte au comptoir crée le flux, l'analyse IA et les réponses assistées exploitent ensuite ce flux — les deux briques que 123Hector sépare, réunies dans un abonnement à 59 € HT/mois.
 
@@ -150,7 +151,7 @@ Grow Lot livre tout ce parcours : roue 100 % gagnante et hub de 4 jeux, carte de
 
 **Choisissez 123Hector si** votre fiche Google reçoit déjà beaucoup d'avis et que le problème est ailleurs : réponses en retard, sujets de plainte non traités, clientèle internationale, multi-lieux. Pour 29 € HT/mois (69 € en 5 lieux), c'est une salle de contrôle de votre e-réputation — mais elle n'ajoute pas un seul avis.
 
-**Choisissez Grow Lot si** votre priorité est de faire monter la note et le volume d'avis — et de faire revenir les clients qui les écrivent : roue de fortune 100 % gagnante, carte Wallet, canal de résolution interne, relances email/SMS/WhatsApp, analyse IA et réponses en Performance — dès **19 € HT/mois**, soit 10 € de moins que le Starter 123Hector.
+**Choisissez Grow Lot si** votre priorité est de faire monter la note et le volume d'avis — et de faire revenir les clients qui les écrivent : roue de fortune 100 % gagnante, carte Wallet, canal de résolution interne, relances email, analyse IA et réponses en Performance — dès **19 € HT/mois**, soit 10 € de moins que le Starter 123Hector.
 
 **En pratique :**
 - **123Hector** = le gestionnaire d'avis existants : analyse par sujet, réponses IA multilingues, benchmark local. Excellent sur son créneau, inutile si la fiche est vide.
@@ -158,9 +159,14 @@ Grow Lot livre tout ce parcours : roue 100 % gagnante et hub de 4 jeux, carte de
 
 </div>
 
+## Quand choisir 123Hector plutôt que Grow Lot
+
+- votre seul besoin est de répondre aux avis Google, avec un budget de 29 € HT/mois ;
+- vous cherchez un outil de réponses automatisées plutôt qu'un programme de fidélité.
+
 <div class="cta-block">
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Créer un compte gratuit</a>
+ <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+ <a href="https://app.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=inscription" class="cta-btn secondary" rel="nofollow sponsored" target="_blank">Créer un compte gratuit</a>
 </div>
 
 ---
@@ -168,33 +174,33 @@ Grow Lot livre tout ce parcours : roue 100 % gagnante et hub de 4 jeux, carte de
 ## Questions fréquentes
 
 <div class="faq-item">
-  <p class="faq-q">Quel est le prix de 123Hector ?</p>
-  <p class="faq-a">123Hector affiche trois plans publics sans engagement : Starter à 29 € HT/mois (1 lieu, jusqu'à 100 avis lus par mois), Pro à 69 € HT/mois (5 lieux, 250 avis/mois par établissement) et Enterprise à 199 € HT/mois (10 lieux, 500 avis/mois par établissement, support prioritaire). L'annual donne −20 %, et chaque compte démarre par 14 jours gratuits sans carte bancaire. Grow Lot démarre à 19 € HT/mois en Essentiel et 59 € HT/mois en Performance.</p>
+ <p class="faq-q">Quel est le prix de 123Hector ?</p>
+ <p class="faq-a">123Hector affiche trois plans publics sans engagement : Starter à 29 € HT/mois (1 lieu, jusqu'à 100 avis lus par mois), Pro à 69 € HT/mois (5 lieux, 250 avis/mois par établissement) et Enterprise à 199 € HT/mois (10 lieux, 500 avis/mois par établissement, support prioritaire). L'annual donne −20 %, et chaque compte démarre par 14 jours gratuits sans carte bancaire. Grow Lot démarre à 19 € HT/mois en Essentiel et 59 € HT/mois en Performance.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">123Hector collecte-t-il de nouveaux avis Google ?</p>
-  <p class="faq-a">Non. Le cœur de 123Hector est la lecture et l'analyse des avis existants sur Google, Tripadvisor et Yelp : analyse par sujet, réponses rédigées par IA dans votre ton, comparaison avec les établissements voisins, alertes. La collecte de nouveaux avis se limite à des outils gratuits (lien et QR code d'avis, affiche à imprimer). Grow Lot, lui, génère activement le flux d'avis : panneau de comptoir, roue de la fortune 100 % gagnante, collecte illimitée — plus de 120 avis Google/mois en moyenne en restauration.</p>
+ <p class="faq-q">123Hector collecte-t-il de nouveaux avis Google ?</p>
+ <p class="faq-a">Non. Le cœur de 123Hector est la lecture et l'analyse des avis existants sur Google, Tripadvisor et Yelp : analyse par sujet, réponses rédigées par IA dans votre ton, comparaison avec les établissements voisins, alertes. La collecte de nouveaux avis se limite à des outils gratuits (lien et QR code d'avis, affiche à imprimer). Grow Lot, lui, génère activement le flux d'avis : panneau de comptoir, roue de la fortune 100 % gagnante, collecte illimitée — plus de 120 avis Google/mois en moyenne en restauration.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Grow Lot répond-il automatiquement aux avis Google ?</p>
-  <p class="faq-a">Oui, dans l'offre Performance (59 € HT/mois) : fiche Google connectée, analyse IA des avis et réponses assistées. 123Hector va plus loin sur ce terrain précis : un brouillon de réponse est rédigé pour chaque avis non répondu des 60 derniers jours, dans votre ton, dans la langue du client avec traduction avant publication — un atout pour les établissements recevant une clientèle internationale.</p>
+ <p class="faq-q">Grow Lot répond-il automatiquement aux avis Google ?</p>
+ <p class="faq-a">Oui, dans l'offre Performance (59 € HT/mois) : fiche Google connectée, analyse IA des avis et réponses assistées. 123Hector va plus loin sur ce terrain précis : un brouillon de réponse est rédigé pour chaque avis non répondu des 60 derniers jours, dans votre ton, dans la langue du client avec traduction avant publication — un atout pour les établissements recevant une clientèle internationale.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">123Hector est-il adapté aux parcs de loisirs, musées et sites touristiques ?</p>
-  <p class="faq-a">Oui, c'est sa cible affichée : hôtels et campings, restaurants, escape games, parcs de loisirs, musées, zoos, parcs d'attractions et attractions touristiques. Son offre multi-lieux (Pro 5 lieux, Enterprise 10 lieux) et son indice de réputation /100 parlent aux sites à fort volume d'avis. Grow Lot vise les commerces physiques qui reçoivent leur clientèle au comptoir : restaurants, salons, boutiques, artisanats.</p>
+ <p class="faq-q">123Hector est-il adapté aux parcs de loisirs, musées et sites touristiques ?</p>
+ <p class="faq-a">Oui, c'est sa cible affichée : hôtels et campings, restaurants, escape games, parcs de loisirs, musées, zoos, parcs d'attractions et attractions touristiques. Son offre multi-lieux (Pro 5 lieux, Enterprise 10 lieux) et son indice de réputation /100 parlent aux sites à fort volume d'avis. Grow Lot vise les commerces physiques qui reçoivent leur clientèle au comptoir : restaurants, salons, boutiques, artisanats.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">123Hector fidélise-t-il les clients, comme Grow Lot ?</p>
-  <p class="faq-a">Non. 123Hector s'arrête à l'avis : il n'y a ni roue de la fortune, ni carte de fidélité, ni relances marketing. Grow Lot combine collecte d'avis et fidélisation : roue 100 % gagnante, hub de 4 jeux, carte Apple et Google Wallet, relances email, SMS et WhatsApp, base clients exploitable.</p>
+ <p class="faq-q">123Hector fidélise-t-il les clients, comme Grow Lot ?</p>
+ <p class="faq-a">Non. 123Hector s'arrête à l'avis : il n'y a ni roue de la fortune, ni carte de fidélité, ni relances marketing. Grow Lot combine collecte d'avis et fidélisation : roue 100 % gagnante, hub de 4 jeux, carte Apple et Google Wallet, relances email, base clients exploitable.</p>
 </div>
 
 <div class="faq-item">
-  <p class="faq-q">Peut-on utiliser Grow Lot et 123Hector ensemble ?</p>
-  <p class="faq-a">Oui, ils sont complémentaires : 123Hector gère et analyse les avis existants, Grow Lot crée le flux de nouveaux avis et la fidélisation. Pour un budget serré, il faut choisir : si votre fiche manque d'avis, Grow Lot d'abord (le flux d'avis est le premier levier de note et de visibilité) ; si votre fiche en reçoit déjà beaucoup et que vous n'arrivez plus à répondre, 123Hector est pertinent. Grow Lot Performance couvre déjà analyse IA et réponses au quotidien.</p>
+ <p class="faq-q">Peut-on utiliser Grow Lot et 123Hector ensemble ?</p>
+ <p class="faq-a">Oui, ils sont complémentaires : 123Hector gère et analyse les avis existants, Grow Lot crée le flux de nouveaux avis et la fidélisation. Pour un budget serré, il faut choisir : si votre fiche manque d'avis, Grow Lot d'abord (le flux d'avis est le premier levier de note et de visibilité) ; si votre fiche en reçoit déjà beaucoup et que vous n'arrivez plus à répondre, 123Hector est pertinent. Grow Lot Performance couvre déjà analyse IA et réponses au quotidien.</p>
 </div>
 
 ## À lire aussi

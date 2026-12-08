@@ -9,6 +9,8 @@ tags: ["Fidélisation", "Loyalty", "E-commerce", "Commerce physique"]
 image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&h=630&fit=crop"
 ---
 
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
+
 ## Introduction
 
 Vous cherchez une solution de fidélisation pour votre commerce ? **Grow Lot** et **Smile.io** sont deux plateformes populaires, mais elles ciblent des besoins différents. Laquelle choisir ?
@@ -22,8 +24,8 @@ Vous cherchez une solution de fidélisation pour votre commerce ? **Grow Lot** e
 | **Tarification** | Essentiel dès 19 € HT/mois (29 € sans engagement), Performance à 59 € HT/mois (79 € sans engagement) | 29 €/mois à 249 $/mois selon le volume |
 | **Gamification** | ✅ Roue interactive (100% gagnante) | ✅ Points + paliers |
 | **Intégration** | Webflow, Shopify, Point de vente | Shopify, WooCommerce, API |
-| **Support avis Google** | ✅ Filtre anti-négatif, auto-réponses | ⚠️ Fonction secondaire |
-| **Relances marketing** | ✅ Email et SMS intégrés (WhatsApp sur Performance) | ❌ Externe (Klaviyo, Mailchimp) |
+| **Support avis Google** | ✅ Collecte et gestion des avis Google, auto-réponses | ⚠️ Fonction secondaire |
+| **Relances marketing** | ✅ Email et SMS intégrés  | ❌ Externe (Klaviyo, Mailchimp) |
 | **ROI moyen** | 6-12 mois | 3-6 mois (e-commerce) |
 
 ## Smile.io : Forces et faiblesses
@@ -49,8 +51,8 @@ Vous cherchez une solution de fidélisation pour votre commerce ? **Grow Lot** e
 ### ✅ Forces
 
 - **100% gamifiée** : Hub de 4 jeux (dont roue 100% gagnante) et cartes de fidélité Apple/Google Wallet
-- **Avis Google intégré** : Filtre anti-négatif + auto-réponses intelligentes
-- **Relances marketing incluses** : Relances email et SMS intégrées (WhatsApp sur Performance)
+- **Avis Google intégré** : Collecte et gestion des avis Google + auto-réponses intelligentes
+- **Relances marketing incluses** : Relances email et SMS intégrées 
 - **Commerces physiques d'abord** : QR code, tablette, supports physiques
 - **Made in France** : Support français, conforme RGPD
 - **Supports physiques inclus** : Panneau de comptoir personnalisé inclus partout, 500 flyers avec Performance
@@ -83,7 +85,12 @@ Vous cherchez une solution de fidélisation pour votre commerce ? **Grow Lot** e
 
 **Smile.io** convient mieux aux **e-merchants** : +15% de commande répétée, -20% churn client.
 
-**Grow Lot** convient mieux aux **commerces physiques** (+100 entreprises accompagnées, +10 000 avis collectés, 94 % de clients satisfaits) : +120 avis Google/mois et +20 % de CA dans la restauration.
+**Grow Lot** convient mieux aux **commerces physiques** (des résultats documentés par l'éditeur, un niveau de satisfaction déclaré par l'éditeur) : +120 avis Google/mois et +20 % de CA dans la restauration.
+
+## Quand choisir Smile.io plutôt que Grow Lot
+
+- vous vendez en ligne sur Shopify et cherchez un programme de fidélité e-commerce ;
+- vous voulez des points et des récompenses sur un site marchand.
 
 ## FAQ
 

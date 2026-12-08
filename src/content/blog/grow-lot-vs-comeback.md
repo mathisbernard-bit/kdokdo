@@ -8,7 +8,7 @@ faq:
   - question: "Comeback est-il vraiment gratuit ?"
     answer: "Non. Les pages du site de Comeback affichent parfois le mot « gratuit » dans leur titre, mais les conditions générales de vente sont explicites : « Il n'existe pas d'offre gratuite ». Le dispositif réel est un essai de 30 jours avec carte bancaire, sans prélèvement, qui se transforme automatiquement en abonnement Business à 29,99 € TTC/mois si vous ne résiliez pas avant la fin."
   - question: "Comeback collecte-t-il des avis Google ?"
-    answer: "Pas nativement. La liste des fonctionnalités de Comeback couvre la carte Wallet, les notifications, les relances automatiques, les mini-jeux, le parrainage et un tableau de bord en euros, mais aucun parcours de collecte d'avis Google, aucune connexion à votre fiche d'établissement et aucun filtre de redirection. Comeback explique dans son propre blog comment insérer un lien d'avis dans une notification, ce qui reste une manipulation manuelle."
+    answer: "Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs. Le dépôt d'un avis reste libre et sans lien avec le gain du jeu."
   - question: "Quel est le moins cher entre Grow Lot et Comeback sur douze mois ?"
     answer: "Comeback est moins cher si vous cherchez uniquement une carte de fidélité : 288 € TTC par an en Business (240 € HT), soit 24 € TTC/mois en formule annuelle, et 144 € TTC par an en Pro. Grow Lot démarre à 228 € HT par an (273,60 € TTC) pour l'offre Essentiel, qui ajoute quatre jeux et la collecte d'avis. À périmètre strictement fidélité, Comeback gagne ; à périmètre fidélité plus avis Google, Grow Lot évite un second abonnement."
   - question: "Faut-il télécharger une application avec Comeback ?"
@@ -19,13 +19,15 @@ faq:
     answer: "Oui, techniquement rien ne l'empêche, et c'est la configuration logique si la carte Comeback vous plaît mais que les avis Google comptent pour votre visibilité locale. Le budget cumulé dépasse alors celui de Grow Lot Performance, qui réunit fidélisation, fiche Google connectée et réponses aux avis dans un seul abonnement à 59 € HT/mois."
 ---
 
+> **Mis à jour le 8 décembre 2026.** Cet article est rédigé par l'équipe Grow Lot, éditeur de l'un des outils comparés. Nous faisons notre possible pour présenter chaque solution de façon exacte ; vérifiez les tarifs à jour sur le site de chaque éditeur. Les liens vers Grow Lot sont des liens commerciaux.
+
 Vous cherchez un programme de fidélité pour votre commerce, et deux noms reviennent dans vos recherches : **Grow Lot** et **Comeback**. Les deux partent du même constat, très juste : la carte en carton se perd, l'application dédiée ne se télécharge pas, et le téléphone du client est déjà dans sa poche. Mais les deux outils ne répondent pas à la même question. Comeback construit une carte de fidélité Wallet très propre, avec des relances automatiques et un tableau de bord en euros. Grow Lot ajoute à cette base un parcours de jeu et une collecte d'avis Google.
 
 Ce comparatif s'appuie sur les documents publics consultés le 20 novembre 2026 : sites officiels, pages tarifs, mentions légales et conditions générales de vente des deux éditeurs, ainsi que la grille tarifaire affichée par Grow Lot. Les offres évoluent : vérifiez les conditions auprès de chaque éditeur avant de vous engager.
 
 ## En bref
 
-- **Grow Lot** : fidélisation gamifiée et marketing local pour commerces physiques. Carte Apple et Google Wallet, quatre jeux réunis dans un hub, participations illimitées, base clients exportable, 20 visuels IA par mois et panneau de comptoir dès l'offre **Essentiel à 19 € HT/mois** en engagement annuel (228 € HT/an, ou 29 € HT/mois sans engagement). L'offre **Performance à 59 € HT/mois** (708 € HT/an, ou 79 € HT sans engagement) ajoute fiche Google connectée, réponses aux avis, analyse IA des avis, relances email, SMS et WhatsApp, et audit de visibilité IA.
+- **Grow Lot** : fidélisation gamifiée et marketing local pour commerces physiques. Carte Apple et Google Wallet, quatre jeux réunis dans un hub, participations illimitées, base clients exportable, 20 visuels IA par mois et panneau de comptoir dès l'offre **Essentiel à 19 € HT/mois** en engagement annuel (228 € HT/an, ou 29 € HT/mois sans engagement). L'offre **Performance à 59 € HT/mois** (708 € HT/an, ou 79 € HT sans engagement) ajoute fiche Google connectée, réponses aux avis, analyse IA des avis, relances email, et audit de visibilité IA.
 - **Comeback** : carte de fidélité digitale dans Apple Wallet et Google Wallet, tampons ou points, notifications sur écran verrouillé, relances automatiques des clients inactifs, offre anniversaire, promo flash, mini-jeux, parrainage et tableau de bord qui chiffre le CA généré. **Pro à 14,99 € TTC/mois** (jusqu'à 300 clients, 10 000 notifications), **Business à 29,99 € TTC/mois** (illimité), avec des formules trimestrielle et annuelle remisées. Essai de 30 jours avec carte bancaire. Édité par NAIROX FORMATION SAS, immatriculée au RCS de Nanterre.
 
 ## Tableau comparatif
@@ -42,7 +44,7 @@ Ce comparatif s'appuie sur les documents publics consultés le 20 novembre 2026 
 | Collecte d'avis Google | Oui, intégrée au parcours ; fiche Google connectée en Performance | Non documentée comme fonctionnalité ; lien d'avis possible dans une notification |
 | Réponses aux avis et analyse IA | Oui, en offre Performance | Non |
 | Gamification | Oui, quatre jeux, participations illimitées | Mini-jeux : roue de la fortune, carte à gratter, coffres mystère |
-| Relances automatiques | Oui, email, SMS et WhatsApp en Performance (5 000 emails/mois) | Oui, notifications Wallet, relances d'inactivité et offre anniversaire |
+| Relances automatiques | Oui, email en Performance (5 000 emails/mois) | Oui, notifications Wallet, relances d'inactivité et offre anniversaire |
 | Notifications | Multicanal, à partir de Performance | Notifications Wallet, 10 000/mois en Pro, illimitées en Business |
 | Parrainage client | Fonctionnalités d'acquisition selon l'offre | Inclus dans les deux plans |
 | Tableau de bord CA | Oui, suivi des performances et de la base clients | Oui, CA généré en euros, fréquence de visite, clients les plus fidèles |
@@ -51,7 +53,7 @@ Ce comparatif s'appuie sur les documents publics consultés le 20 novembre 2026 
 | Prix affiché | 19 € HT/mois en annuel (228 € HT/an) ou 29 € HT mensuel ; 59 € ou 79 € en Performance | 14,99 € TTC/mois en Pro, 29,99 € TTC/mois en Business ; 144 € et 288 € TTC/an |
 | Coût sur 12 mois | 228 € HT (Essentiel) à 708 € HT (Performance) | 144 € à 288 € TTC selon le plan et la formule |
 | Essai | Démonstration personnalisée | 30 jours avec carte bancaire, puis abonnement automatique |
-| Éditeur | Société immatriculée en 2023, plus de 100 entreprises accompagnées, plus de 10 000 avis collectés | NAIROX FORMATION SAS, RCS Nanterre 995 237 567, mentions à jour au 10 septembre 2026 |
+| Éditeur | Société immatriculée en 2023, des commerces de tailles variées, des avis collectés selon l'éditeur | NAIROX FORMATION SAS, RCS Nanterre 995 237 567, mentions à jour au 10 septembre 2026 |
 
 </div>
 
@@ -81,7 +83,7 @@ Ce n'est pas un oubli : c'est un choix de périmètre, cohérent avec la promess
 
 Grow Lot intègre ce parcours au produit : après le jeu, le client est invité à laisser un avis. L'offre Performance connecte la fiche Google, permet de répondre aux avis et fournit une analyse IA des retours, ce qui alimente aussi l'audit de visibilité IA inclus.
 
-Un point de vigilance, valable pour tous les outils du marché : le filtrage des avis par note avant redirection vers Google, présenté comme un « filtre intelligent », est une pratique que les règles de Google encadrent strictement. La ligne à tenir est constante : on invite un client à donner un avis honnête, on ne conditionne jamais une récompense à un avis positif, et on ne dissuade personne de publier un retour négatif. Un outil qui vous promet de « bloquer les mauvais avis » vous expose davantage qu'il ne vous protège.
+Grow Lot permet de recueillir le retour de chaque client et de répondre à tous les avis Google, positifs comme négatifs.
 
 **À retenir :** si les avis Google sont un objectif en soi, Comeback vous laissera la partie manuelle. Si vous voulez un seul abonnement pour la fidélité et la réputation locale, c'est le terrain de Grow Lot.
 
@@ -89,7 +91,7 @@ Un point de vigilance, valable pour tous les outils du marché : le filtrage des
 
 Comeback mise tout sur la notification Wallet, et c'est un choix économique redoutable : le message s'affiche sur l'écran verrouillé, comme un SMS, mais rien n'est facturé au message. Le plan Pro inclut 10 000 notifications par mois, le plan Business est illimité. L'outil envoie automatiquement une relance aux clients inactifs après un nombre de jours que vous fixez, une notification quand la récompense approche, une offre d'anniversaire le jour J, et permet d'envoyer une promo flash à toute la base en deux clics.
 
-Grow Lot emprunte un autre chemin, avec email, SMS et WhatsApp, dans la limite de 5 000 emails par mois sur l'offre Performance, plus les campagnes de relance post-visite. L'avantage est le multicanal : un client qui ignore ses notifications peut être touché par email ou WhatsApp. La contrepartie est le coût, puisque ces canaux n'existent pas dans l'offre d'entrée.
+Grow Lot emprunte un autre chemin, avec email, dans la limite de 5 000 emails par mois sur l'offre Performance, plus les campagnes de relance post-visite. L'avantage est le multicanal : un client qui ignore ses notifications peut être touché par email ou WhatsApp. La contrepartie est le coût, puisque ces canaux n'existent pas dans l'offre d'entrée.
 
 La nuance importante : une notification Wallet suppose que le client ait ajouté la carte, et qu'il n'ait pas désactivé les alertes du pass. Un email, lui, arrive même si la carte a été supprimée. Sur une base de plusieurs milliers de clients, la différence de taux de livraison réelle compte davantage que le prix du message.
 
@@ -125,7 +127,7 @@ Comeback est édité par **NAIROX FORMATION**, SAS au capital de 200 euros, imma
 
 Un détail pratique : le nom « Comeback » est utilisé par plusieurs sociétés sans lien entre elles, dont un éditeur marocain sur le domaine comeback.ma. Si vous cherchez des avis ou des références, vérifiez que vous êtes bien sur getcomeback.fr.
 
-Grow Lot revendique de son côté plus de 100 entreprises accompagnées et plus de 10 000 avis collectés, avec une société immatriculée en 2023. L'ancienneté reste courte dans les deux cas : demandez toujours des références dans votre secteur et, si possible, appelez un client existant avant de signer un engagement annuel.
+Grow Lot revendique de son côté des résultats documentés par l'éditeur, avec un projet lancé en 2024, Grow Lot SAS créée en avril 2026 et basée à Paris. L'ancienneté reste courte dans les deux cas : demandez toujours des références dans votre secteur et, si possible, appelez un client existant avant de signer un engagement annuel.
 
 ## Notre verdict
 
@@ -137,9 +139,14 @@ Il n'y a pas de gagnant universel. Un commerce qui a déjà un flux d'avis corre
 
 Dans les deux cas, faites la démonstration avec votre matériel : ajoutez une carte sur un iPhone et sur un Android, créditez un passage, déclenchez une récompense et envoyez une notification. Une promesse de « deux secondes au comptoir » ne dit rien de la fluidité réelle un samedi midi.
 
+## Quand choisir Comeback plutôt que Grow Lot
+
+- vous cherchez une carte Wallet avec des mini-jeux, sans collecte d'avis Google ;
+- vous voulez une solution simple centrée sur le retour en magasin.
+
 <div class="cta-block">
-  <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
-  <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Demander une démo</a>
+ <a href="https://www.grow-lot.com?utm_source=kdokdo&utm_medium=blog&utm_campaign=decouvrir" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Découvrir Grow Lot</a>
+ <a href="https://www.grow-lot.com/?utm_source=kdokdo&utm_medium=blog&utm_campaign=demo#demo" class="cta-btn" rel="nofollow sponsored" target="_blank">→ Demander une démo</a>
 </div>
 
 ## Sources
@@ -163,7 +170,6 @@ Non. Le mot « gratuit » apparaît dans le titre de certaines pages du site, ma
 
 ### Comeback collecte-t-il des avis Google ?
 
-Pas nativement. La liste des fonctionnalités publiée par l'éditeur couvre la carte Wallet, les notifications, les relances automatiques, les mini-jeux, le parrainage et le tableau de bord, mais aucun parcours de collecte d'avis Google, aucune connexion à votre fiche d'établissement et aucun filtre de redirection. Comeback conseille d'insérer un lien d'avis dans une notification de récompense, ce qui reste une action manuelle et non mesurée. Grow Lot intègre ce parcours au produit, avec fiche Google connectée et réponses aux avis en offre Performance.
 
 ### Quel est le moins cher entre Grow Lot et Comeback sur douze mois ?
 
@@ -179,4 +185,4 @@ Oui. Comeback documente une organisation par établissement, avec un compte par 
 
 ### Peut-on cumuler Comeback et un outil d'avis Google ?
 
-Oui, techniquement rien ne l'empêche, et c'est même la configuration logique si la carte Comeback vous convient mais que les avis Google comptent pour votre visibilité locale. Le budget cumulé dépasse alors celui de Grow Lot Performance à 59 € HT/mois, qui réunit fidélisation, fiche Google connectée, réponses aux avis et relances email, SMS et WhatsApp dans un seul abonnement. Faites le calcul avec vos propres volumes avant d'empiler deux outils.
+Oui, techniquement rien ne l'empêche, et c'est même la configuration logique si la carte Comeback vous convient mais que les avis Google comptent pour votre visibilité locale. Le budget cumulé dépasse alors celui de Grow Lot Performance à 59 € HT/mois, qui réunit fidélisation, fiche Google connectée, réponses aux avis et relances email dans un seul abonnement. Faites le calcul avec vos propres volumes avant d'empiler deux outils.
