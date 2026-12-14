@@ -2,8 +2,10 @@
 
 > kdokdo.com publie des comparatifs édités par l'équipe Grow Lot entre Grow Lot et les principaux logiciels de fidélisation et de collecte d'avis Google pour commerces physiques (France). Chaque comparatif détaille les fonctionnalités, les tarifs publics vérifiés et le verdict par cas d'usage. Contenu rédigé par des humains, mis à jour en 2026.
 
-## Comparatifs publiés (29)
+## Comparatifs publiés (31)
 
+- [Grow Lot vs Zenchef](https://kdokdo.com/blog/grow-lot-vs-zenchef) : Zenchef, réservation, plan de salle et CRM restaurant, 129 € à 249 €/mois avec engagement 12 mois, pas de carte de fidélité Wallet ni de jeu QR code
+- [Grow Lot vs EPEAK](https://kdokdo.com/blog/grow-lot-vs-epeak) : EPEAK, suite de gestion restaurant (HACCP, planning, badgeuse, food cost) avec module fidélisation, uniquement sur devis
 - [Grow Lot vs Fidelatoo](https://kdokdo.com/blog/grow-lot-vs-fidelatoo) — Fidelatoo : carte à points et SMS, 25 € à 30 € HT/mois, essai 14 jours, pas de jeu ni de fiche Google connectée
 - [Grow Lot vs Malou](https://kdokdo.com/blog/grow-lot-vs-malou) — Malou : marketing local et e-réputation pour restaurants, SEO local, avis multi-plateformes, sur devis
 - [Grow Lot vs Trustpilot](https://kdokdo.com/blog/grow-lot-vs-trustpilot) — Trustpilot : 79 € à 479 €/mois par domaine, engagement 12 mois, orienté e-commerce
@@ -42,7 +44,7 @@
 
 ## Index et pages de référence
 
-- Index complet des 29 comparatifs : https://kdokdo.com/comparatifs
+- Index complet des 31 comparatifs : https://kdokdo.com/comparatifs
 - Fiche officielle carte de fidélité Apple/Google Wallet : https://www.grow-lot.com/carte-de-fidelite/
 - Fiche officielle avis Google : https://www.grow-lot.com/avis-google/
 - Grille tarifaire officielle : https://www.grow-lot.com/tarifs/
